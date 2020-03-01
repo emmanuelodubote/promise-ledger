@@ -1,0 +1,1887 @@
+contact_id,loan_id,contact_date,collector,channel,outcome,promise_amount,promise_date
+C000001,L00003,2019-09-16,M. Chen,Phone,Promise to pay,575.68,2019-09-27
+C000002,L00003,2019-11-17,M. Chen,Email,Promise to pay,575.68,2019-11-21
+C000003,L00003,2020-04-08,M. Chen,Email,Paid in call,,
+C000004,L00003,2020-07-06,M. Chen,Phone,Paid in call,,
+C000005,L00006,2019-04-10,A. Bello,SMS,Left message,,
+C000006,L00006,2019-05-06,A. Bello,Phone,Promise to pay,562.34,2019-05-13
+C000007,L00006,2019-06-12,A. Bello,Email,Promise to pay,562.34,2019-06-18
+C000008,L00006,2019-07-05,A. Bello,SMS,Promise to pay,562.34,2019-07-10
+C000009,L00006,2019-08-15,A. Bello,Phone,Refused,,
+C000010,L00006,2019-09-11,A. Bello,Phone,Promise to pay,562.34,2019-09-23
+C000011,L00006,2019-10-08,A. Bello,Phone,Promise to pay,2811.70,2019-10-13
+C000012,L00006,2020-09-13,A. Bello,SMS,Promise to pay,562.34,2020-09-18
+C000013,L00006,2020-10-11,A. Bello,Phone,Promise to pay,1687.02,2020-10-18
+C000014,L00009,2019-03-08,M. Chen,Email,Promise to pay,455.20,2019-03-16
+C000015,L00009,2019-04-18,M. Chen,SMS,No answer,,
+C000016,L00009,2019-05-06,M. Chen,Email,Refused,,
+C000017,L00009,2019-06-07,M. Chen,Email,Left message,,
+C000018,L00012,2019-08-05,A. Bello,SMS,Promise to pay,1392.02,2019-08-17
+C000019,L00014,2019-05-12,K. Osei,Letter,Refused,,
+C000020,L00014,2019-07-15,K. Osei,SMS,Promise to pay,3059.24,2019-07-28
+C000021,L00014,2019-08-13,K. Osei,Letter,Promise to pay,764.81,2019-08-23
+C000022,L00014,2019-09-08,K. Osei,Letter,No answer,,
+C000023,L00014,2019-10-07,K. Osei,Phone,Promise to pay,764.81,2019-10-15
+C000024,L00014,2019-12-20,K. Osei,Phone,Refused,,
+C000025,L00018,2019-05-10,A. Bello,Phone,Left message,,
+C000026,L00018,2019-07-05,A. Bello,Email,Refused,,
+C000027,L00018,2019-08-17,A. Bello,Email,Promise to pay,356.36,2019-08-25
+C000028,L00018,2019-09-14,A. Bello,SMS,Left message,,
+C000029,L00018,2019-10-13,A. Bello,Phone,Promise to pay,356.36,2019-10-17
+C000030,L00019,2020-12-25,J. Ruiz,Phone,No answer,,
+C000031,L00022,2020-07-08,T. Walker,SMS,Left message,,
+C000032,L00022,2020-08-06,T. Walker,SMS,Left message,,
+C000033,L00022,2020-09-13,T. Walker,Email,Left message,,
+C000034,L00022,2020-10-11,T. Walker,Phone,Promise to pay,762.24,2020-10-18
+C000035,L00024,2019-06-12,A. Bello,SMS,Promise to pay,893.74,2019-06-23
+C000036,L00024,2020-03-20,A. Bello,Email,No answer,,
+C000037,L00024,2020-05-18,A. Bello,Email,Paid in call,,
+C000038,L00025,2019-04-19,J. Ruiz,Phone,Promise to pay,288.20,2019-04-28
+C000039,L00025,2019-05-15,J. Ruiz,Phone,Promise to pay,288.20,2019-05-18
+C000040,L00025,2019-07-20,J. Ruiz,Phone,Promise to pay,288.20,2019-07-23
+C000041,L00025,2019-09-12,J. Ruiz,Phone,Refused,,
+C000042,L00025,2019-10-06,J. Ruiz,Phone,Promise to pay,288.20,2019-10-20
+C000043,L00025,2019-11-06,J. Ruiz,Phone,Promise to pay,288.20,2019-11-14
+C000044,L00025,2019-12-17,J. Ruiz,Email,No answer,,
+C000045,L00025,2020-01-20,J. Ruiz,SMS,Paid in call,,
+C000046,L00028,2020-04-07,T. Walker,Email,Refused,,
+C000047,L00028,2020-05-20,T. Walker,Email,Left message,,
+C000048,L00031,2019-05-19,J. Ruiz,SMS,Paid in call,,
+C000049,L00031,2020-03-18,J. Ruiz,SMS,Refused,,
+C000050,L00031,2020-11-20,J. Ruiz,Email,Paid in call,,
+C000051,L00033,2019-10-16,M. Chen,SMS,Promise to pay,80.70,2019-10-26
+C000052,L00033,2019-11-10,M. Chen,SMS,Paid in call,,
+C000053,L00036,2019-07-15,A. Bello,Phone,Promise to pay,422.18,2019-07-24
+C000054,L00036,2019-08-05,A. Bello,Email,Left message,,
+C000055,L00036,2019-09-16,A. Bello,SMS,Left message,,
+C000056,L00036,2019-10-11,A. Bello,SMS,Paid in call,,
+C000057,L00036,2020-06-18,A. Bello,Email,Refused,,
+C000058,L00036,2020-07-13,A. Bello,Phone,Promise to pay,422.18,2020-07-24
+C000059,L00036,2020-08-09,A. Bello,SMS,Promise to pay,844.36,2020-08-17
+C000060,L00036,2020-12-12,A. Bello,SMS,Paid in call,,
+C000061,L00039,2019-09-14,M. Chen,Letter,No answer,,
+C000062,L00039,2019-10-15,M. Chen,Phone,Paid in call,,
+C000063,L00039,2020-04-06,M. Chen,Phone,Promise to pay,229.65,2020-04-08
+C000064,L00039,2020-06-20,M. Chen,Phone,Left message,,
+C000065,L00039,2020-07-15,M. Chen,Phone,Refused,,
+C000066,L00039,2020-08-16,M. Chen,Phone,Left message,,
+C000067,L00039,2020-09-15,M. Chen,SMS,Promise to pay,229.65,2020-09-25
+C000068,L00039,2020-10-16,M. Chen,Phone,Promise to pay,1377.90,2020-10-27
+C000069,L00040,2019-10-17,T. Walker,Phone,Paid in call,,
+C000070,L00043,2019-05-16,J. Ruiz,SMS,Promise to pay,307.64,2019-05-20
+C000071,L00044,2019-10-20,K. Osei,Phone,Promise to pay,760.30,2019-11-03
+C000072,L00044,2019-11-06,K. Osei,Letter,Paid in call,,
+C000073,L00045,2019-04-18,M. Chen,Phone,Refused,,
+C000074,L00047,2019-08-10,S. Patel,Phone,Refused,,
+C000075,L00047,2019-09-12,S. Patel,SMS,Left message,,
+C000076,L00047,2019-11-10,S. Patel,Phone,Promise to pay,222.78,2019-11-12
+C000077,L00047,2019-12-12,S. Patel,Phone,Promise to pay,891.12,2019-12-24
+C000078,L00047,2020-01-07,S. Patel,Letter,Left message,,
+C000079,L00047,2020-02-08,S. Patel,SMS,Left message,,
+C000080,L00047,2020-03-13,S. Patel,Email,Left message,,
+C000081,L00049,2020-03-09,J. Ruiz,SMS,Promise to pay,208.46,2020-03-23
+C000082,L00053,2019-12-09,S. Patel,Phone,Left message,,
+C000083,L00053,2020-01-10,S. Patel,Phone,Paid in call,,
+C000084,L00053,2020-10-19,S. Patel,Phone,Refused,,
+C000085,L00053,2020-11-12,S. Patel,SMS,Promise to pay,666.60,2020-11-16
+C000086,L00056,2019-04-08,K. Osei,SMS,Paid in call,,
+C000087,L00061,2019-08-05,J. Ruiz,Letter,Left message,,
+C000088,L00061,2019-09-17,J. Ruiz,SMS,Promise to pay,1023.57,2019-09-23
+C000089,L00062,2019-11-06,K. Osei,Phone,Left message,,
+C000090,L00064,2020-03-17,T. Walker,Letter,Paid in call,,
+C000091,L00064,2020-10-07,T. Walker,Phone,Refused,,
+C000092,L00066,2019-11-06,A. Bello,Email,Refused,,
+C000093,L00066,2019-12-12,A. Bello,Letter,Promise to pay,754.32,2019-12-26
+C000094,L00066,2020-11-12,A. Bello,SMS,Left message,,
+C000095,L00066,2020-12-08,A. Bello,Phone,Promise to pay,251.44,2020-12-17
+C000096,L00067,2019-11-14,J. Ruiz,Phone,Promise to pay,645.78,2019-11-17
+C000097,L00069,2019-05-12,M. Chen,Phone,Refused,,
+C000098,L00069,2019-06-07,M. Chen,Letter,Left message,,
+C000099,L00069,2019-07-10,M. Chen,Letter,Left message,,
+C000100,L00069,2019-09-05,M. Chen,SMS,Promise to pay,672.15,2019-09-14
+C000101,L00070,2020-10-16,T. Walker,Letter,Refused,,
+C000102,L00070,2020-11-08,T. Walker,SMS,Paid in call,,
+C000103,L00080,2020-05-19,K. Osei,Phone,Promise to pay,281.01,2020-05-24
+C000104,L00080,2020-06-16,K. Osei,SMS,Promise to pay,374.68,2020-06-23
+C000105,L00080,2020-07-11,K. Osei,Email,Refused,,
+C000106,L00080,2020-08-12,K. Osei,Email,Promise to pay,93.67,2020-08-22
+C000107,L00080,2020-09-06,K. Osei,Phone,Refused,,
+C000108,L00089,2019-09-18,S. Patel,Phone,Refused,,
+C000109,L00089,2019-10-18,S. Patel,Email,Refused,,
+C000110,L00089,2020-06-06,S. Patel,Letter,Refused,,
+C000111,L00089,2020-07-12,S. Patel,SMS,Promise to pay,1928.88,2020-07-20
+C000112,L00089,2020-09-11,S. Patel,Phone,Promise to pay,3214.80,2020-09-18
+C000113,L00090,2020-07-11,A. Bello,Phone,Promise to pay,670.43,2020-07-21
+C000114,L00090,2020-08-14,A. Bello,Phone,Promise to pay,1340.86,2020-08-27
+C000115,L00092,2020-08-16,K. Osei,Phone,Paid in call,,
+C000116,L00093,2019-07-18,M. Chen,SMS,Paid in call,,
+C000117,L00093,2020-02-18,M. Chen,Phone,Promise to pay,496.77,2020-02-21
+C000118,L00093,2020-03-07,M. Chen,Phone,Paid in call,,
+C000119,L00093,2020-05-10,M. Chen,SMS,Refused,,
+C000120,L00093,2020-07-14,M. Chen,Email,Refused,,
+C000121,L00093,2020-09-16,M. Chen,Email,Promise to pay,165.59,2020-09-19
+C000122,L00095,2020-04-20,S. Patel,SMS,Refused,,
+C000123,L00095,2020-06-12,S. Patel,SMS,Paid in call,,
+C000124,L00096,2020-03-11,A. Bello,Phone,Paid in call,,
+C000125,L00096,2020-06-06,A. Bello,Phone,Promise to pay,362.80,2020-06-09
+C000126,L00097,2020-10-14,J. Ruiz,Phone,Paid in call,,
+C000127,L00098,2019-07-15,K. Osei,Phone,Promise to pay,414.84,2019-07-17
+C000128,L00098,2019-08-17,K. Osei,Email,No answer,,
+C000129,L00098,2019-10-18,K. Osei,Letter,No answer,,
+C000130,L00098,2019-11-15,K. Osei,SMS,Promise to pay,2074.20,2019-11-21
+C000131,L00099,2020-02-17,M. Chen,SMS,Paid in call,,
+C000132,L00100,2019-06-19,T. Walker,Email,No answer,,
+C000133,L00100,2019-07-07,T. Walker,Phone,Paid in call,,
+C000134,L00102,2020-11-05,A. Bello,SMS,No answer,,
+C000135,L00102,2020-12-16,A. Bello,Phone,No answer,,
+C000136,L00104,2020-05-20,K. Osei,Phone,Promise to pay,647.52,2020-05-30
+C000137,L00105,2019-05-11,M. Chen,Email,Paid in call,,
+C000138,L00105,2020-09-05,M. Chen,Phone,Promise to pay,783.16,2020-09-11
+C000139,L00106,2020-04-14,T. Walker,Phone,Refused,,
+C000140,L00106,2020-05-07,T. Walker,SMS,Promise to pay,471.59,2020-05-19
+C000141,L00106,2020-06-17,T. Walker,Phone,Paid in call,,
+C000142,L00107,2019-10-09,S. Patel,Phone,Left message,,
+C000143,L00110,2019-05-19,K. Osei,Letter,No answer,,
+C000144,L00110,2019-06-05,K. Osei,SMS,Refused,,
+C000145,L00110,2019-07-06,K. Osei,Email,No answer,,
+C000146,L00110,2019-08-12,K. Osei,Letter,Left message,,
+C000147,L00110,2020-08-08,K. Osei,Phone,Paid in call,,
+C000148,L00111,2019-08-16,M. Chen,Letter,Promise to pay,1034.74,2019-08-19
+C000149,L00111,2019-09-06,M. Chen,SMS,Promise to pay,517.37,2019-09-20
+C000150,L00111,2019-10-05,M. Chen,Email,Paid in call,,
+C000151,L00112,2020-06-06,T. Walker,SMS,Left message,,
+C000152,L00112,2020-07-05,T. Walker,Phone,Refused,,
+C000153,L00112,2020-08-15,T. Walker,Phone,Promise to pay,1635.36,2020-08-23
+C000154,L00112,2020-09-06,T. Walker,Phone,Promise to pay,2180.48,2020-09-17
+C000155,L00114,2020-10-10,A. Bello,SMS,Left message,,
+C000156,L00115,2019-12-11,J. Ruiz,Phone,Promise to pay,781.95,2019-12-18
+C000157,L00115,2020-01-14,J. Ruiz,Phone,No answer,,
+C000158,L00115,2020-02-06,J. Ruiz,SMS,No answer,,
+C000159,L00115,2020-03-16,J. Ruiz,Email,Refused,,
+C000160,L00115,2020-04-13,J. Ruiz,SMS,Paid in call,,
+C000161,L00117,2020-10-17,M. Chen,Phone,Promise to pay,532.53,2020-10-30
+C000162,L00117,2020-11-16,M. Chen,Phone,Promise to pay,710.04,2020-11-30
+C000163,L00118,2019-09-20,T. Walker,Phone,Left message,,
+C000164,L00118,2019-10-19,T. Walker,Phone,Promise to pay,406.70,2019-10-27
+C000165,L00118,2020-06-14,T. Walker,Phone,Refused,,
+C000166,L00118,2020-07-19,T. Walker,Phone,Promise to pay,610.05,2020-07-21
+C000167,L00118,2020-08-18,T. Walker,SMS,No answer,,
+C000168,L00123,2020-04-15,M. Chen,Phone,Left message,,
+C000169,L00123,2020-05-09,M. Chen,Letter,Left message,,
+C000170,L00124,2019-12-16,T. Walker,SMS,Refused,,
+C000171,L00124,2020-02-06,T. Walker,Phone,Promise to pay,1857.48,2020-02-19
+C000172,L00124,2020-03-09,T. Walker,Phone,Promise to pay,2476.64,2020-03-17
+C000173,L00124,2020-05-06,T. Walker,Phone,Left message,,
+C000174,L00126,2020-09-14,A. Bello,Phone,No answer,,
+C000175,L00126,2020-10-10,A. Bello,Phone,Left message,,
+C000176,L00126,2020-11-15,A. Bello,Phone,No answer,,
+C000177,L00126,2020-12-27,A. Bello,SMS,No answer,,
+C000178,L00128,2019-08-20,K. Osei,Letter,Refused,,
+C000179,L00128,2020-05-17,K. Osei,SMS,No answer,,
+C000180,L00128,2020-06-15,K. Osei,Phone,Promise to pay,1172.31,2020-06-27
+C000181,L00129,2020-11-05,M. Chen,Phone,Promise to pay,594.36,2020-11-18
+C000182,L00129,2020-12-20,M. Chen,Phone,Promise to pay,891.54,2021-01-01
+C000183,L00131,2019-07-06,S. Patel,Phone,Promise to pay,151.50,2019-07-19
+C000184,L00131,2019-08-17,S. Patel,Phone,Left message,,
+C000185,L00131,2019-09-16,S. Patel,Phone,Promise to pay,75.75,2019-09-22
+C000186,L00131,2019-10-07,S. Patel,Phone,Promise to pay,303.00,2019-10-18
+C000187,L00134,2020-09-17,K. Osei,SMS,Refused,,
+C000188,L00134,2020-10-17,K. Osei,Phone,Promise to pay,148.62,2020-10-31
+C000189,L00134,2020-11-10,K. Osei,Phone,Promise to pay,148.62,2020-11-18
+C000190,L00134,2020-12-28,K. Osei,Phone,Paid in call,,
+C000191,L00137,2019-10-09,S. Patel,Phone,Paid in call,,
+C000192,L00139,2019-04-05,J. Ruiz,SMS,Promise to pay,1536.40,2019-04-08
+C000193,L00139,2019-05-15,J. Ruiz,Email,Refused,,
+C000194,L00141,2019-07-10,M. Chen,Email,Promise to pay,489.50,2019-07-14
+C000195,L00141,2019-08-05,M. Chen,SMS,Refused,,
+C000196,L00141,2019-09-15,M. Chen,Email,Paid in call,,
+C000197,L00141,2020-12-17,M. Chen,Phone,Promise to pay,489.50,2020-12-23
+C000198,L00142,2020-03-11,T. Walker,SMS,Promise to pay,71.43,2020-03-24
+C000199,L00142,2020-07-09,T. Walker,Email,Paid in call,,
+C000200,L00143,2020-02-08,S. Patel,Email,Paid in call,,
+C000201,L00157,2020-09-12,J. Ruiz,Phone,No answer,,
+C000202,L00157,2020-10-08,J. Ruiz,Letter,Promise to pay,310.71,2020-10-18
+C000203,L00157,2020-11-10,J. Ruiz,Phone,Left message,,
+C000204,L00157,2020-12-10,J. Ruiz,Email,Promise to pay,310.71,2020-12-12
+C000205,L00158,2020-06-19,K. Osei,Phone,Refused,,
+C000206,L00163,2019-09-10,J. Ruiz,Email,Promise to pay,822.12,2019-09-23
+C000207,L00164,2020-07-11,K. Osei,Phone,Promise to pay,238.12,2020-07-14
+C000208,L00164,2020-08-20,K. Osei,Phone,Promise to pay,714.36,2020-08-22
+C000209,L00164,2020-09-15,K. Osei,SMS,Promise to pay,238.12,2020-09-17
+C000210,L00164,2020-10-07,K. Osei,Letter,Promise to pay,952.48,2020-10-19
+C000211,L00164,2020-11-10,K. Osei,SMS,Promise to pay,952.48,2020-11-13
+C000212,L00166,2019-04-13,T. Walker,SMS,Promise to pay,514.08,2019-04-18
+C000213,L00166,2019-05-05,T. Walker,SMS,Refused,,
+C000214,L00166,2019-06-07,T. Walker,Phone,Refused,,
+C000215,L00166,2019-10-08,T. Walker,Email,Paid in call,,
+C000216,L00166,2020-11-15,T. Walker,SMS,No answer,,
+C000217,L00170,2019-07-19,K. Osei,Phone,Paid in call,,
+C000218,L00174,2019-07-08,A. Bello,Phone,Promise to pay,699.09,2019-07-15
+C000219,L00176,2020-03-12,K. Osei,Email,Refused,,
+C000220,L00176,2020-04-18,K. Osei,SMS,Promise to pay,1616.46,2020-04-20
+C000221,L00176,2020-05-09,K. Osei,SMS,Promise to pay,538.82,2020-05-13
+C000222,L00176,2020-06-12,K. Osei,SMS,No answer,,
+C000223,L00176,2020-07-06,K. Osei,Phone,Paid in call,,
+C000224,L00177,2019-09-17,M. Chen,Phone,Promise to pay,312.06,2019-09-28
+C000225,L00178,2019-11-11,T. Walker,Phone,Paid in call,,
+C000226,L00179,2019-05-09,S. Patel,Letter,Refused,,
+C000227,L00179,2019-06-10,S. Patel,Phone,Refused,,
+C000228,L00179,2019-07-20,S. Patel,Email,Refused,,
+C000229,L00179,2019-08-08,S. Patel,SMS,Promise to pay,250.23,2019-08-14
+C000230,L00179,2019-09-06,S. Patel,Email,Refused,,
+C000231,L00181,2020-02-19,J. Ruiz,Phone,Left message,,
+C000232,L00181,2020-03-17,J. Ruiz,Phone,Promise to pay,641.76,2020-03-24
+C000233,L00185,2020-05-17,S. Patel,Email,Paid in call,,
+C000234,L00190,2020-03-12,T. Walker,SMS,Refused,,
+C000235,L00191,2019-08-11,S. Patel,SMS,Promise to pay,148.50,2019-08-13
+C000236,L00194,2019-06-18,K. Osei,Email,Promise to pay,169.92,2019-06-29
+C000237,L00194,2019-07-06,K. Osei,SMS,Paid in call,,
+C000238,L00194,2020-01-18,K. Osei,SMS,Promise to pay,169.92,2020-01-23
+C000239,L00194,2020-02-14,K. Osei,Phone,Promise to pay,169.92,2020-02-28
+C000240,L00194,2020-03-19,K. Osei,Letter,Left message,,
+C000241,L00194,2020-04-08,K. Osei,SMS,Paid in call,,
+C000242,L00194,2020-11-13,K. Osei,Email,Left message,,
+C000243,L00194,2020-12-25,K. Osei,Letter,Promise to pay,339.84,2021-01-08
+C000244,L00199,2020-11-17,J. Ruiz,SMS,No answer,,
+C000245,L00199,2020-12-08,J. Ruiz,Phone,Promise to pay,4054.80,2020-12-12
+C000246,L00200,2020-10-10,K. Osei,Phone,Paid in call,,
+C000247,L00201,2019-11-08,M. Chen,SMS,Left message,,
+C000248,L00206,2019-12-16,K. Osei,Email,Left message,,
+C000249,L00207,2020-09-08,M. Chen,Phone,Promise to pay,639.16,2020-09-18
+C000250,L00207,2020-10-16,M. Chen,Phone,Paid in call,,
+C000251,L00213,2020-12-12,M. Chen,Phone,Paid in call,,
+C000252,L00214,2020-10-18,T. Walker,Phone,No answer,,
+C000253,L00216,2020-02-16,A. Bello,Phone,No answer,,
+C000254,L00216,2020-03-13,A. Bello,Phone,Promise to pay,1086.99,2020-03-23
+C000255,L00219,2019-10-07,M. Chen,Phone,No answer,,
+C000256,L00219,2019-11-06,M. Chen,Letter,Paid in call,,
+C000257,L00219,2020-03-17,M. Chen,Phone,Promise to pay,1367.72,2020-03-21
+C000258,L00219,2020-12-19,M. Chen,Phone,No answer,,
+C000259,L00222,2020-06-08,A. Bello,Phone,No answer,,
+C000260,L00222,2020-07-11,A. Bello,Email,Promise to pay,936.34,2020-07-13
+C000261,L00222,2020-08-16,A. Bello,SMS,Refused,,
+C000262,L00222,2020-09-13,A. Bello,Phone,No answer,,
+C000263,L00225,2019-08-08,M. Chen,Phone,Promise to pay,708.06,2019-08-21
+C000264,L00225,2019-09-19,M. Chen,SMS,Refused,,
+C000265,L00227,2020-10-05,S. Patel,Phone,Promise to pay,346.80,2020-10-10
+C000266,L00227,2020-11-13,S. Patel,SMS,No answer,,
+C000267,L00227,2020-12-25,S. Patel,Letter,No answer,,
+C000268,L00228,2020-02-16,A. Bello,Letter,Promise to pay,188.87,2020-02-22
+C000269,L00228,2020-03-20,A. Bello,Phone,No answer,,
+C000270,L00234,2020-06-20,A. Bello,Email,Refused,,
+C000271,L00234,2020-07-15,A. Bello,SMS,Promise to pay,879.42,2020-07-18
+C000272,L00235,2020-01-19,J. Ruiz,Phone,Promise to pay,262.74,2020-01-21
+C000273,L00236,2019-08-13,K. Osei,SMS,No answer,,
+C000274,L00236,2019-09-10,K. Osei,Letter,Promise to pay,976.82,2019-09-19
+C000275,L00236,2019-10-17,K. Osei,SMS,Promise to pay,2930.46,2019-10-25
+C000276,L00236,2019-11-11,K. Osei,Phone,Refused,,
+C000277,L00236,2020-01-08,K. Osei,Letter,Refused,,
+C000278,L00236,2020-03-12,K. Osei,SMS,Paid in call,,
+C000279,L00239,2020-08-19,S. Patel,Email,Promise to pay,245.68,2020-08-28
+C000280,L00241,2020-07-06,J. Ruiz,Phone,Promise to pay,1151.56,2020-07-17
+C000281,L00241,2020-08-10,J. Ruiz,Email,Refused,,
+C000282,L00241,2020-09-14,J. Ruiz,Phone,Paid in call,,
+C000283,L00242,2020-02-06,K. Osei,Phone,Promise to pay,920.56,2020-02-12
+C000284,L00242,2020-03-08,K. Osei,Phone,Promise to pay,460.28,2020-03-20
+C000285,L00242,2020-04-13,K. Osei,Letter,Left message,,
+C000286,L00243,2019-12-07,M. Chen,SMS,Promise to pay,756.23,2019-12-12
+C000287,L00243,2020-01-19,M. Chen,Phone,Promise to pay,756.23,2020-01-29
+C000288,L00243,2020-02-12,M. Chen,Email,Promise to pay,756.23,2020-02-22
+C000289,L00243,2020-03-11,M. Chen,SMS,Promise to pay,2268.69,2020-03-15
+C000290,L00243,2020-04-16,M. Chen,Phone,Promise to pay,3024.92,2020-04-19
+C000291,L00243,2020-12-16,M. Chen,Phone,Promise to pay,756.23,2020-12-27
+C000292,L00244,2020-01-11,T. Walker,Phone,No answer,,
+C000293,L00244,2020-02-10,T. Walker,Phone,Paid in call,,
+C000294,L00245,2020-12-06,S. Patel,SMS,Promise to pay,247.17,2020-12-14
+C000295,L00248,2019-06-08,K. Osei,Phone,Left message,,
+C000296,L00250,2020-06-13,T. Walker,SMS,Promise to pay,223.70,2020-06-24
+C000297,L00252,2019-08-06,A. Bello,Phone,Refused,,
+C000298,L00252,2019-09-14,A. Bello,Phone,No answer,,
+C000299,L00258,2020-08-11,A. Bello,SMS,Left message,,
+C000300,L00258,2020-09-14,A. Bello,SMS,Left message,,
+C000301,L00258,2020-10-09,A. Bello,Phone,Refused,,
+C000302,L00258,2020-11-09,A. Bello,Email,Promise to pay,77.13,2020-11-11
+C000303,L00259,2020-08-06,J. Ruiz,Phone,Left message,,
+C000304,L00259,2020-09-18,J. Ruiz,Phone,Promise to pay,1409.13,2020-09-20
+C000305,L00263,2020-01-08,S. Patel,SMS,Promise to pay,436.52,2020-01-22
+C000306,L00263,2020-02-19,S. Patel,Phone,No answer,,
+C000307,L00263,2020-06-09,S. Patel,Phone,Refused,,
+C000308,L00266,2020-10-19,K. Osei,Phone,No answer,,
+C000309,L00266,2020-11-13,K. Osei,Phone,Left message,,
+C000310,L00266,2020-12-17,K. Osei,SMS,Paid in call,,
+C000311,L00267,2020-03-05,M. Chen,Email,Paid in call,,
+C000312,L00273,2019-07-18,M. Chen,Phone,Left message,,
+C000313,L00273,2019-08-13,M. Chen,SMS,No answer,,
+C000314,L00274,2020-06-19,T. Walker,Phone,Promise to pay,204.44,2020-07-02
+C000315,L00274,2020-08-17,T. Walker,Letter,Left message,,
+C000316,L00278,2019-06-13,K. Osei,SMS,No answer,,
+C000317,L00278,2019-08-10,K. Osei,Email,Left message,,
+C000318,L00278,2019-09-12,K. Osei,SMS,No answer,,
+C000319,L00278,2019-10-12,K. Osei,Phone,Promise to pay,5119.15,2019-10-23
+C000320,L00278,2020-10-14,K. Osei,Phone,Promise to pay,2047.66,2020-10-17
+C000321,L00281,2020-05-18,S. Patel,Email,Paid in call,,
+C000322,L00284,2020-07-19,K. Osei,Letter,Promise to pay,1149.28,2020-07-28
+C000323,L00284,2020-08-14,K. Osei,SMS,No answer,,
+C000324,L00284,2020-09-09,K. Osei,SMS,Paid in call,,
+C000325,L00288,2020-03-14,A. Bello,SMS,Left message,,
+C000326,L00288,2020-04-16,A. Bello,SMS,Paid in call,,
+C000327,L00289,2020-01-08,J. Ruiz,Phone,Promise to pay,1154.56,2020-01-19
+C000328,L00292,2020-01-06,T. Walker,SMS,Promise to pay,317.99,2020-01-17
+C000329,L00292,2020-03-18,T. Walker,Phone,Promise to pay,317.99,2020-03-30
+C000330,L00292,2020-04-13,T. Walker,SMS,Paid in call,,
+C000331,L00293,2019-07-15,S. Patel,SMS,Promise to pay,366.12,2019-07-23
+C000332,L00293,2019-08-14,S. Patel,SMS,Promise to pay,122.04,2019-08-18
+C000333,L00293,2019-10-08,S. Patel,SMS,Promise to pay,732.24,2019-10-18
+C000334,L00293,2020-09-09,S. Patel,Phone,Promise to pay,244.08,2020-09-14
+C000335,L00293,2020-10-18,S. Patel,Letter,No answer,,
+C000336,L00293,2020-11-08,S. Patel,Phone,Refused,,
+C000337,L00294,2020-06-17,A. Bello,Email,Left message,,
+C000338,L00294,2020-07-10,A. Bello,Letter,Left message,,
+C000339,L00299,2020-05-08,S. Patel,Phone,Promise to pay,88.29,2020-05-10
+C000340,L00299,2020-07-11,S. Patel,Phone,Left message,,
+C000341,L00300,2020-02-14,A. Bello,Phone,Paid in call,,
+C000342,L00301,2020-03-07,J. Ruiz,SMS,Paid in call,,
+C000343,L00302,2020-03-16,K. Osei,Phone,Promise to pay,1452.02,2020-03-21
+C000344,L00302,2020-04-08,K. Osei,SMS,No answer,,
+C000345,L00303,2020-03-06,M. Chen,Letter,No answer,,
+C000346,L00303,2020-04-14,M. Chen,Letter,Refused,,
+C000347,L00303,2020-05-13,M. Chen,Letter,Left message,,
+C000348,L00303,2020-06-05,M. Chen,Phone,Promise to pay,515.56,2020-06-12
+C000349,L00303,2020-08-19,M. Chen,Email,Promise to pay,773.34,2020-08-29
+C000350,L00305,2019-09-11,S. Patel,SMS,Left message,,
+C000351,L00305,2019-11-16,S. Patel,Letter,No answer,,
+C000352,L00306,2019-08-20,A. Bello,SMS,Promise to pay,1035.36,2019-08-23
+C000353,L00306,2019-09-06,A. Bello,Email,Left message,,
+C000354,L00306,2019-10-13,A. Bello,Letter,Paid in call,,
+C000355,L00307,2020-10-09,J. Ruiz,Phone,Promise to pay,650.48,2020-10-18
+C000356,L00308,2020-12-19,K. Osei,Phone,Paid in call,,
+C000357,L00311,2019-11-19,S. Patel,Email,Paid in call,,
+C000358,L00313,2020-08-18,J. Ruiz,SMS,Refused,,
+C000359,L00313,2020-10-20,J. Ruiz,Email,Refused,,
+C000360,L00313,2020-11-05,J. Ruiz,Phone,Promise to pay,202.22,2020-11-15
+C000361,L00313,2020-12-27,J. Ruiz,Email,Promise to pay,1011.10,2021-01-05
+C000362,L00317,2020-08-16,S. Patel,Phone,No answer,,
+C000363,L00318,2019-05-05,A. Bello,SMS,Promise to pay,1246.62,2019-05-07
+C000364,L00318,2019-06-06,A. Bello,Email,Left message,,
+C000365,L00318,2019-07-12,A. Bello,SMS,No answer,,
+C000366,L00318,2019-09-11,A. Bello,Letter,Paid in call,,
+C000367,L00318,2020-06-07,A. Bello,Phone,Refused,,
+C000368,L00318,2020-07-08,A. Bello,Letter,Paid in call,,
+C000369,L00320,2019-11-15,K. Osei,Email,Left message,,
+C000370,L00320,2019-12-07,K. Osei,Phone,Promise to pay,1850.07,2019-12-20
+C000371,L00320,2020-01-18,K. Osei,Phone,Paid in call,,
+C000372,L00321,2019-10-16,M. Chen,Phone,Promise to pay,222.96,2019-10-23
+C000373,L00321,2019-11-11,M. Chen,SMS,Paid in call,,
+C000374,L00321,2020-04-11,M. Chen,Letter,No answer,,
+C000375,L00321,2020-05-11,M. Chen,Email,No answer,,
+C000376,L00321,2020-06-15,M. Chen,SMS,Left message,,
+C000377,L00321,2020-07-13,M. Chen,SMS,Left message,,
+C000378,L00323,2019-07-19,S. Patel,Email,Refused,,
+C000379,L00323,2019-08-17,S. Patel,Email,Promise to pay,535.04,2019-08-29
+C000380,L00323,2019-09-16,S. Patel,Letter,Refused,,
+C000381,L00323,2019-10-16,S. Patel,Phone,Left message,,
+C000382,L00323,2019-11-18,S. Patel,Phone,Promise to pay,133.76,2019-11-29
+C000383,L00324,2020-12-23,A. Bello,Phone,Promise to pay,1110.14,2020-12-27
+C000384,L00325,2020-03-18,J. Ruiz,Email,Paid in call,,
+C000385,L00327,2019-05-13,M. Chen,SMS,Refused,,
+C000386,L00327,2019-06-05,M. Chen,Phone,Promise to pay,195.42,2019-06-07
+C000387,L00327,2019-07-20,M. Chen,SMS,Promise to pay,781.68,2019-08-03
+C000388,L00328,2020-06-15,T. Walker,Email,Promise to pay,1028.64,2020-06-17
+C000389,L00328,2020-07-09,T. Walker,Email,Refused,,
+C000390,L00328,2020-08-14,T. Walker,Phone,Promise to pay,514.32,2020-08-26
+C000391,L00328,2020-09-11,T. Walker,Phone,Promise to pay,514.32,2020-09-21
+C000392,L00329,2019-11-12,S. Patel,Email,Paid in call,,
+C000393,L00331,2019-07-18,J. Ruiz,Email,Paid in call,,
+C000394,L00331,2020-09-09,J. Ruiz,Phone,Left message,,
+C000395,L00331,2020-10-08,J. Ruiz,Phone,Promise to pay,666.69,2020-10-15
+C000396,L00331,2020-12-11,J. Ruiz,SMS,Paid in call,,
+C000397,L00333,2019-12-20,M. Chen,Phone,No answer,,
+C000398,L00333,2020-01-06,M. Chen,SMS,No answer,,
+C000399,L00333,2020-02-17,M. Chen,Email,No answer,,
+C000400,L00333,2020-03-13,M. Chen,Email,Refused,,
+C000401,L00333,2020-04-19,M. Chen,SMS,Paid in call,,
+C000402,L00334,2020-03-10,T. Walker,Phone,Paid in call,,
+C000403,L00336,2020-05-17,A. Bello,Phone,Paid in call,,
+C000404,L00336,2020-08-07,A. Bello,Email,Promise to pay,733.40,2020-08-12
+C000405,L00336,2020-09-16,A. Bello,SMS,Promise to pay,1466.80,2020-09-30
+C000406,L00337,2020-07-20,J. Ruiz,SMS,Promise to pay,334.40,2020-07-29
+C000407,L00340,2019-10-06,T. Walker,Email,Refused,,
+C000408,L00340,2019-11-14,T. Walker,Email,Promise to pay,552.24,2019-11-25
+C000409,L00340,2020-01-18,T. Walker,Phone,No answer,,
+C000410,L00340,2020-02-05,T. Walker,Phone,Refused,,
+C000411,L00340,2020-03-14,T. Walker,Letter,No answer,,
+C000412,L00340,2020-04-09,T. Walker,Letter,Paid in call,,
+C000413,L00340,2020-07-05,T. Walker,Phone,Promise to pay,184.08,2020-07-09
+C000414,L00340,2020-08-11,T. Walker,SMS,Refused,,
+C000415,L00340,2020-10-11,T. Walker,Email,Refused,,
+C000416,L00340,2020-11-17,T. Walker,Email,Promise to pay,184.08,2020-11-30
+C000417,L00340,2020-12-09,T. Walker,SMS,Left message,,
+C000418,L00342,2020-06-06,A. Bello,Phone,Left message,,
+C000419,L00346,2020-08-11,T. Walker,Phone,Promise to pay,295.66,2020-08-19
+C000420,L00347,2019-08-16,S. Patel,Phone,Promise to pay,593.73,2019-08-26
+C000421,L00347,2019-09-19,S. Patel,Phone,Paid in call,,
+C000422,L00350,2019-10-10,K. Osei,Phone,Promise to pay,1039.94,2019-10-20
+C000423,L00353,2020-12-19,S. Patel,Email,Left message,,
+C000424,L00354,2019-08-05,A. Bello,SMS,Left message,,
+C000425,L00354,2019-09-05,A. Bello,Phone,No answer,,
+C000426,L00354,2019-10-13,A. Bello,Email,Promise to pay,2312.12,2019-10-19
+C000427,L00355,2020-01-16,J. Ruiz,Phone,Left message,,
+C000428,L00355,2020-02-10,J. Ruiz,Phone,Promise to pay,887.49,2020-02-22
+C000429,L00355,2020-03-13,J. Ruiz,Phone,Paid in call,,
+C000430,L00356,2020-11-06,K. Osei,Phone,No answer,,
+C000431,L00357,2019-09-12,M. Chen,SMS,Paid in call,,
+C000432,L00357,2020-09-08,M. Chen,SMS,Refused,,
+C000433,L00357,2020-10-15,M. Chen,Phone,Promise to pay,1703.08,2020-10-27
+C000434,L00357,2020-12-11,M. Chen,Email,No answer,,
+C000435,L00359,2020-12-22,S. Patel,Email,Paid in call,,
+C000436,L00361,2019-12-12,J. Ruiz,SMS,No answer,,
+C000437,L00361,2020-01-20,J. Ruiz,Phone,Promise to pay,415.50,2020-01-22
+C000438,L00362,2019-12-15,K. Osei,Email,Paid in call,,
+C000439,L00362,2020-05-05,K. Osei,Phone,Promise to pay,1233.96,2020-05-10
+C000440,L00363,2020-11-17,M. Chen,Phone,Paid in call,,
+C000441,L00364,2019-06-15,T. Walker,Phone,Promise to pay,704.74,2019-06-20
+C000442,L00364,2020-10-10,T. Walker,Phone,Promise to pay,704.74,2020-10-13
+C000443,L00365,2019-11-15,S. Patel,SMS,Left message,,
+C000444,L00365,2019-12-19,S. Patel,SMS,Promise to pay,370.08,2019-12-27
+C000445,L00365,2020-01-10,S. Patel,Phone,Paid in call,,
+C000446,L00371,2019-07-20,S. Patel,Phone,Promise to pay,1086.12,2019-07-29
+C000447,L00371,2019-08-15,S. Patel,Phone,Refused,,
+C000448,L00371,2019-10-18,S. Patel,SMS,Promise to pay,2172.24,2019-10-23
+C000449,L00371,2019-11-13,S. Patel,SMS,Paid in call,,
+C000450,L00378,2019-09-19,A. Bello,SMS,Paid in call,,
+C000451,L00381,2020-04-15,M. Chen,Email,Refused,,
+C000452,L00381,2020-07-19,M. Chen,SMS,Promise to pay,1793.85,2020-08-01
+C000453,L00382,2020-01-06,T. Walker,Email,Refused,,
+C000454,L00385,2020-04-06,J. Ruiz,Phone,Left message,,
+C000455,L00385,2020-05-11,J. Ruiz,SMS,Promise to pay,105.08,2020-05-21
+C000456,L00385,2020-06-17,J. Ruiz,Phone,Promise to pay,420.32,2020-07-01
+C000457,L00385,2020-09-13,J. Ruiz,Phone,Left message,,
+C000458,L00385,2020-10-17,J. Ruiz,SMS,Paid in call,,
+C000459,L00386,2020-01-10,K. Osei,SMS,Paid in call,,
+C000460,L00389,2019-10-15,S. Patel,Email,Paid in call,,
+C000461,L00390,2020-02-06,A. Bello,Phone,Promise to pay,464.23,2020-02-08
+C000462,L00390,2020-03-07,A. Bello,Phone,Promise to pay,928.46,2020-03-18
+C000463,L00390,2020-04-12,A. Bello,Phone,Paid in call,,
+C000464,L00392,2020-06-07,K. Osei,Phone,Promise to pay,1130.86,2020-06-20
+C000465,L00392,2020-07-05,K. Osei,SMS,Refused,,
+C000466,L00392,2020-08-20,K. Osei,SMS,Paid in call,,
+C000467,L00394,2019-10-08,T. Walker,Phone,Left message,,
+C000468,L00394,2020-01-16,T. Walker,Phone,Promise to pay,3441.85,2020-01-23
+C000469,L00394,2020-04-17,T. Walker,SMS,No answer,,
+C000470,L00395,2019-07-06,S. Patel,SMS,Promise to pay,732.91,2019-07-03
+C000471,L00395,2019-08-15,S. Patel,Phone,Paid in call,,
+C000472,L00395,2020-08-18,S. Patel,Phone,Left message,,
+C000473,L00395,2020-09-13,S. Patel,Letter,Paid in call,,
+C000474,L00396,2020-02-16,A. Bello,SMS,Paid in call,,
+C000475,L00396,2020-10-05,A. Bello,Phone,Promise to pay,310.64,2020-10-16
+C000476,L00398,2020-03-07,K. Osei,Email,Refused,,
+C000477,L00399,2019-06-12,M. Chen,Phone,Refused,,
+C000478,L00399,2019-07-17,M. Chen,Letter,Refused,,
+C000479,L00399,2019-09-07,M. Chen,Phone,Promise to pay,2210.40,2019-09-11
+C000480,L00403,2019-06-20,J. Ruiz,SMS,Paid in call,,
+C000481,L00403,2020-10-08,J. Ruiz,Phone,No answer,,
+C000482,L00403,2020-11-07,J. Ruiz,Phone,Paid in call,,
+C000483,L00404,2020-09-20,K. Osei,SMS,Paid in call,,
+C000484,L00409,2020-09-19,J. Ruiz,Phone,Paid in call,,
+C000485,L00415,2019-10-20,J. Ruiz,Phone,Promise to pay,1373.18,2019-10-31
+C000486,L00415,2020-12-26,J. Ruiz,Letter,No answer,,
+C000487,L00418,2020-06-14,T. Walker,Email,No answer,,
+C000488,L00418,2020-07-19,T. Walker,Phone,Left message,,
+C000489,L00418,2020-09-18,T. Walker,SMS,Paid in call,,
+C000490,L00420,2020-07-18,A. Bello,Phone,Promise to pay,282.04,2020-08-01
+C000491,L00424,2019-10-10,T. Walker,SMS,Paid in call,,
+C000492,L00426,2019-06-16,A. Bello,Email,Left message,,
+C000493,L00426,2020-07-08,A. Bello,Email,Left message,,
+C000494,L00426,2020-08-15,A. Bello,Email,Left message,,
+C000495,L00426,2020-09-18,A. Bello,Email,Promise to pay,1985.12,2020-10-02
+C000496,L00426,2020-10-17,A. Bello,SMS,Left message,,
+C000497,L00426,2020-11-09,A. Bello,Phone,Left message,,
+C000498,L00426,2020-12-18,A. Bello,Email,Paid in call,,
+C000499,L00427,2019-08-16,J. Ruiz,Phone,Promise to pay,288.46,2019-08-22
+C000500,L00429,2019-07-12,M. Chen,Phone,Promise to pay,471.82,2019-07-15
+C000501,L00429,2019-08-09,M. Chen,Letter,Refused,,
+C000502,L00429,2019-09-07,M. Chen,Email,Refused,,
+C000503,L00429,2019-11-19,M. Chen,Phone,Promise to pay,471.82,2019-11-26
+C000504,L00429,2019-12-14,M. Chen,SMS,Promise to pay,707.73,2019-12-20
+C000505,L00429,2020-01-08,M. Chen,SMS,Left message,,
+C000506,L00429,2020-02-19,M. Chen,Phone,Refused,,
+C000507,L00429,2020-03-19,M. Chen,Phone,Promise to pay,235.91,2020-03-24
+C000508,L00433,2019-11-12,J. Ruiz,SMS,Promise to pay,1514.92,2019-11-25
+C000509,L00438,2020-08-11,A. Bello,SMS,Refused,,
+C000510,L00442,2020-05-12,T. Walker,Phone,Promise to pay,409.96,2020-05-18
+C000511,L00446,2019-09-12,K. Osei,Phone,No answer,,
+C000512,L00446,2019-10-18,K. Osei,SMS,Left message,,
+C000513,L00451,2020-05-20,J. Ruiz,Email,Promise to pay,290.35,2020-05-30
+C000514,L00451,2020-06-17,J. Ruiz,Phone,No answer,,
+C000515,L00451,2020-07-19,J. Ruiz,Phone,Promise to pay,290.35,2020-08-01
+C000516,L00451,2020-08-09,J. Ruiz,Phone,Promise to pay,290.35,2020-08-17
+C000517,L00453,2019-09-16,M. Chen,SMS,Promise to pay,1316.14,2019-09-26
+C000518,L00453,2020-04-05,M. Chen,Letter,Left message,,
+C000519,L00453,2020-11-17,M. Chen,SMS,Left message,,
+C000520,L00453,2020-12-05,M. Chen,Phone,Promise to pay,658.07,2020-12-11
+C000521,L00455,2019-09-16,S. Patel,Phone,Refused,,
+C000522,L00455,2019-10-19,S. Patel,Email,Refused,,
+C000523,L00455,2019-11-10,S. Patel,Phone,Promise to pay,175.28,2019-11-14
+C000524,L00456,2019-09-17,A. Bello,Letter,Promise to pay,299.01,2019-09-30
+C000525,L00456,2019-10-12,A. Bello,Phone,Promise to pay,99.67,2019-10-15
+C000526,L00456,2019-11-13,A. Bello,SMS,No answer,,
+C000527,L00456,2019-12-07,A. Bello,SMS,Promise to pay,99.67,2019-12-12
+C000528,L00456,2020-01-12,A. Bello,Email,Promise to pay,99.67,2020-01-23
+C000529,L00456,2020-02-07,A. Bello,Phone,Promise to pay,398.68,2020-02-12
+C000530,L00456,2020-06-20,A. Bello,Phone,Refused,,
+C000531,L00456,2020-08-07,A. Bello,SMS,Promise to pay,99.67,2020-08-11
+C000532,L00456,2020-10-14,A. Bello,Email,Promise to pay,99.67,2020-10-22
+C000533,L00457,2019-11-20,J. Ruiz,Phone,Refused,,
+C000534,L00459,2020-02-15,M. Chen,Phone,Refused,,
+C000535,L00459,2020-03-15,M. Chen,SMS,Left message,,
+C000536,L00459,2020-06-07,M. Chen,Phone,Paid in call,,
+C000537,L00462,2020-04-07,A. Bello,Email,Refused,,
+C000538,L00462,2020-05-15,A. Bello,Phone,Refused,,
+C000539,L00462,2020-06-08,A. Bello,SMS,Promise to pay,539.25,2020-06-21
+C000540,L00463,2020-04-07,J. Ruiz,Email,No answer,,
+C000541,L00463,2020-05-05,J. Ruiz,Phone,Paid in call,,
+C000542,L00464,2019-10-16,K. Osei,Phone,Promise to pay,1266.96,2019-10-29
+C000543,L00464,2019-11-05,K. Osei,Letter,Paid in call,,
+C000544,L00468,2020-01-14,A. Bello,Phone,Promise to pay,140.05,2020-01-18
+C000545,L00468,2020-02-07,A. Bello,Phone,Promise to pay,420.15,2020-02-11
+C000546,L00468,2020-03-16,A. Bello,SMS,Paid in call,,
+C000547,L00470,2020-12-10,K. Osei,Email,No answer,,
+C000548,L00471,2020-12-26,M. Chen,Phone,Promise to pay,2263.78,2020-12-29
+C000549,L00477,2019-09-13,M. Chen,Email,Left message,,
+C000550,L00482,2020-01-17,K. Osei,Letter,Refused,,
+C000551,L00482,2020-07-12,K. Osei,SMS,Paid in call,,
+C000552,L00483,2019-09-06,M. Chen,Letter,Left message,,
+C000553,L00484,2019-12-10,T. Walker,Letter,Left message,,
+C000554,L00484,2020-07-19,T. Walker,SMS,No answer,,
+C000555,L00485,2019-11-07,S. Patel,Letter,Left message,,
+C000556,L00485,2019-12-05,S. Patel,Email,No answer,,
+C000557,L00488,2020-07-11,K. Osei,Email,Refused,,
+C000558,L00488,2020-08-12,K. Osei,Email,Promise to pay,1546.90,2020-08-21
+C000559,L00492,2020-07-09,A. Bello,Letter,Promise to pay,1173.92,2020-07-19
+C000560,L00492,2020-08-06,A. Bello,Letter,Paid in call,,
+C000561,L00494,2019-11-11,K. Osei,Letter,Promise to pay,195.26,2019-11-22
+C000562,L00494,2019-12-11,K. Osei,Phone,Promise to pay,292.89,2019-12-22
+C000563,L00495,2019-08-08,M. Chen,Letter,Left message,,
+C000564,L00495,2019-10-18,M. Chen,Phone,Promise to pay,1352.12,2019-10-21
+C000565,L00495,2019-11-14,M. Chen,Phone,Left message,,
+C000566,L00495,2019-12-11,M. Chen,Phone,Paid in call,,
+C000567,L00497,2020-04-12,S. Patel,Phone,Promise to pay,621.70,2020-04-17
+C000568,L00498,2020-12-13,A. Bello,Phone,Promise to pay,455.38,2020-12-24
+C000569,L00499,2020-04-13,J. Ruiz,Phone,Promise to pay,611.55,2020-04-24
+C000570,L00499,2020-07-09,J. Ruiz,Phone,Promise to pay,611.55,2020-07-20
+C000571,L00499,2020-08-09,J. Ruiz,Phone,Promise to pay,3057.75,2020-08-15
+C000572,L00507,2020-05-19,M. Chen,Email,No answer,,
+C000573,L00514,2019-10-08,T. Walker,Phone,No answer,,
+C000574,L00514,2019-11-10,T. Walker,Email,No answer,,
+C000575,L00514,2019-12-17,T. Walker,Phone,Promise to pay,2431.92,2019-12-26
+C000576,L00514,2020-01-18,T. Walker,Phone,Promise to pay,607.98,2020-01-20
+C000577,L00514,2020-04-19,T. Walker,Phone,Refused,,
+C000578,L00515,2020-11-08,S. Patel,Phone,Left message,,
+C000579,L00515,2020-12-17,S. Patel,Phone,Left message,,
+C000580,L00518,2020-09-12,K. Osei,Email,Left message,,
+C000581,L00518,2020-10-20,K. Osei,Phone,Promise to pay,1469.16,2020-11-03
+C000582,L00518,2020-11-19,K. Osei,Letter,Refused,,
+C000583,L00518,2020-12-24,K. Osei,SMS,No answer,,
+C000584,L00520,2019-10-13,T. Walker,Phone,Promise to pay,76.68,2019-10-24
+C000585,L00520,2019-11-13,T. Walker,Phone,Paid in call,,
+C000586,L00522,2020-12-21,A. Bello,Letter,Promise to pay,401.44,2021-01-01
+C000587,L00523,2020-01-17,J. Ruiz,Phone,Promise to pay,934.14,2020-01-23
+C000588,L00523,2020-03-08,J. Ruiz,Email,Promise to pay,467.07,2020-03-15
+C000589,L00523,2020-04-20,J. Ruiz,Phone,Paid in call,,
+C000590,L00533,2020-02-05,S. Patel,Phone,Left message,,
+C000591,L00533,2020-04-15,S. Patel,Letter,Refused,,
+C000592,L00536,2020-12-14,K. Osei,Phone,Promise to pay,1938.72,2020-12-18
+C000593,L00537,2019-10-19,M. Chen,Phone,Promise to pay,2173.24,2019-10-23
+C000594,L00537,2020-12-07,M. Chen,Phone,No answer,,
+C000595,L00541,2020-07-18,J. Ruiz,Phone,Refused,,
+C000596,L00541,2020-08-10,J. Ruiz,SMS,Left message,,
+C000597,L00541,2020-10-09,J. Ruiz,Email,Refused,,
+C000598,L00541,2020-11-12,J. Ruiz,SMS,Promise to pay,1976.30,2020-11-24
+C000599,L00541,2020-12-20,J. Ruiz,Phone,No answer,,
+C000600,L00542,2020-06-14,K. Osei,Email,No answer,,
+C000601,L00542,2020-07-10,K. Osei,Phone,Promise to pay,693.15,2020-07-16
+C000602,L00544,2020-06-13,T. Walker,Phone,Promise to pay,1390.30,2020-06-22
+C000603,L00549,2019-10-14,M. Chen,Email,Paid in call,,
+C000604,L00549,2020-01-19,M. Chen,SMS,No answer,,
+C000605,L00549,2020-02-11,M. Chen,SMS,Refused,,
+C000606,L00551,2020-09-20,S. Patel,SMS,No answer,,
+C000607,L00551,2020-11-06,S. Patel,Phone,Refused,,
+C000608,L00554,2020-05-10,K. Osei,Phone,Promise to pay,445.68,2020-05-13
+C000609,L00554,2020-06-16,K. Osei,SMS,Paid in call,,
+C000610,L00554,2020-08-07,K. Osei,Phone,Refused,,
+C000611,L00554,2020-09-18,K. Osei,Phone,Left message,,
+C000612,L00554,2020-10-09,K. Osei,Phone,Paid in call,,
+C000613,L00558,2019-08-08,A. Bello,Phone,No answer,,
+C000614,L00558,2019-09-07,A. Bello,SMS,Paid in call,,
+C000615,L00558,2019-11-08,A. Bello,Phone,Promise to pay,259.28,2019-11-21
+C000616,L00558,2019-12-15,A. Bello,Phone,No answer,,
+C000617,L00558,2020-01-15,A. Bello,Phone,Refused,,
+C000618,L00558,2020-02-13,A. Bello,Email,Refused,,
+C000619,L00558,2020-03-17,A. Bello,Email,Refused,,
+C000620,L00558,2020-04-11,A. Bello,Email,Paid in call,,
+C000621,L00559,2019-12-20,J. Ruiz,Letter,Promise to pay,313.75,2019-12-28
+C000622,L00559,2020-01-05,J. Ruiz,SMS,Promise to pay,313.75,2020-01-07
+C000623,L00559,2020-02-08,J. Ruiz,Email,Refused,,
+C000624,L00559,2020-04-06,J. Ruiz,Letter,Left message,,
+C000625,L00562,2020-03-07,T. Walker,Letter,Paid in call,,
+C000626,L00564,2019-10-20,A. Bello,Email,Promise to pay,809.14,2019-10-22
+C000627,L00564,2019-11-12,A. Bello,Phone,Promise to pay,404.57,2019-11-24
+C000628,L00564,2019-12-20,A. Bello,SMS,Left message,,
+C000629,L00564,2020-01-18,A. Bello,Email,Refused,,
+C000630,L00565,2020-11-14,J. Ruiz,Email,Promise to pay,523.43,2020-11-21
+C000631,L00565,2020-12-16,J. Ruiz,Phone,Promise to pay,1570.29,2020-12-22
+C000632,L00566,2019-12-15,K. Osei,SMS,Paid in call,,
+C000633,L00569,2019-12-18,S. Patel,Phone,Left message,,
+C000634,L00569,2020-01-15,S. Patel,Email,Refused,,
+C000635,L00573,2020-08-10,M. Chen,Email,Paid in call,,
+C000636,L00575,2019-08-14,S. Patel,Letter,No answer,,
+C000637,L00575,2019-09-17,S. Patel,SMS,Paid in call,,
+C000638,L00575,2020-01-09,S. Patel,Phone,No answer,,
+C000639,L00575,2020-02-18,S. Patel,Phone,Promise to pay,1318.40,2020-03-02
+C000640,L00575,2020-04-10,S. Patel,Letter,Left message,,
+C000641,L00575,2020-05-10,S. Patel,Phone,Promise to pay,1318.40,2020-05-22
+C000642,L00581,2020-10-07,S. Patel,Email,Refused,,
+C000643,L00581,2020-11-14,S. Patel,Phone,Paid in call,,
+C000644,L00583,2020-07-08,J. Ruiz,Phone,Refused,,
+C000645,L00583,2020-08-20,J. Ruiz,SMS,Promise to pay,408.57,2020-08-26
+C000646,L00583,2020-10-16,J. Ruiz,SMS,Promise to pay,136.19,2020-10-28
+C000647,L00583,2020-11-17,J. Ruiz,Email,Promise to pay,136.19,2020-11-26
+C000648,L00583,2020-12-27,J. Ruiz,Email,No answer,,
+C000649,L00585,2020-03-05,M. Chen,Email,Promise to pay,187.46,2020-03-15
+C000650,L00587,2019-09-19,S. Patel,SMS,No answer,,
+C000651,L00587,2019-10-19,S. Patel,Phone,Paid in call,,
+C000652,L00587,2020-05-14,S. Patel,Phone,Promise to pay,1981.44,2020-05-27
+C000653,L00587,2020-06-05,S. Patel,SMS,No answer,,
+C000654,L00591,2019-11-20,M. Chen,SMS,Promise to pay,620.67,2019-11-29
+C000655,L00591,2019-12-19,M. Chen,Email,Refused,,
+C000656,L00591,2020-01-13,M. Chen,Email,Refused,,
+C000657,L00591,2020-02-11,M. Chen,Phone,Promise to pay,620.67,2020-02-25
+C000658,L00591,2020-03-07,M. Chen,Phone,Paid in call,,
+C000659,L00592,2020-11-14,T. Walker,Phone,Left message,,
+C000660,L00592,2020-12-12,T. Walker,Phone,Promise to pay,274.14,2020-12-15
+C000661,L00594,2020-05-17,A. Bello,Phone,Promise to pay,521.28,2020-05-24
+C000662,L00594,2020-10-08,A. Bello,SMS,Left message,,
+C000663,L00602,2019-10-09,K. Osei,SMS,Paid in call,,
+C000664,L00602,2020-08-12,K. Osei,Phone,Promise to pay,444.30,2020-08-26
+C000665,L00602,2020-09-07,K. Osei,Email,Left message,,
+C000666,L00602,2020-10-09,K. Osei,Email,Left message,,
+C000667,L00604,2019-12-20,T. Walker,SMS,Refused,,
+C000668,L00604,2020-01-13,T. Walker,Phone,Promise to pay,881.89,2020-01-26
+C000669,L00604,2020-02-10,T. Walker,Phone,Promise to pay,1763.78,2020-02-22
+C000670,L00604,2020-03-09,T. Walker,Email,Paid in call,,
+C000671,L00604,2020-06-15,T. Walker,Phone,Left message,,
+C000672,L00605,2020-07-18,S. Patel,SMS,Paid in call,,
+C000673,L00606,2020-05-05,A. Bello,Phone,Promise to pay,2331.18,2020-05-11
+C000674,L00606,2020-09-19,A. Bello,Phone,Promise to pay,2331.18,2020-09-22
+C000675,L00611,2020-01-11,S. Patel,Phone,Promise to pay,408.86,2020-01-23
+C000676,L00617,2020-10-16,S. Patel,SMS,Paid in call,,
+C000677,L00619,2020-06-16,J. Ruiz,Phone,Refused,,
+C000678,L00619,2020-07-08,J. Ruiz,Phone,Promise to pay,1300.56,2020-07-12
+C000679,L00619,2020-09-11,J. Ruiz,SMS,Left message,,
+C000680,L00620,2019-11-14,K. Osei,SMS,No answer,,
+C000681,L00620,2019-12-19,K. Osei,SMS,Promise to pay,316.41,2019-12-29
+C000682,L00621,2020-10-08,M. Chen,SMS,Paid in call,,
+C000683,L00623,2019-08-19,S. Patel,Letter,Left message,,
+C000684,L00623,2019-09-08,S. Patel,Letter,Paid in call,,
+C000685,L00623,2020-06-12,S. Patel,Phone,Paid in call,,
+C000686,L00623,2020-09-19,S. Patel,Letter,Refused,,
+C000687,L00626,2019-11-13,K. Osei,Email,Paid in call,,
+C000688,L00627,2019-10-17,M. Chen,Phone,Promise to pay,1177.04,2019-10-23
+C000689,L00627,2019-12-15,M. Chen,SMS,No answer,,
+C000690,L00627,2020-02-10,M. Chen,Phone,Paid in call,,
+C000691,L00627,2020-06-07,M. Chen,Phone,No answer,,
+C000692,L00627,2020-07-11,M. Chen,SMS,Promise to pay,588.52,2020-07-15
+C000693,L00627,2020-08-17,M. Chen,Letter,Left message,,
+C000694,L00627,2020-09-06,M. Chen,Letter,Refused,,
+C000695,L00628,2020-08-15,T. Walker,SMS,Promise to pay,914.06,2020-08-20
+C000696,L00628,2020-09-06,T. Walker,Phone,Promise to pay,1371.09,2020-09-17
+C000697,L00632,2019-10-09,K. Osei,SMS,Paid in call,,
+C000698,L00632,2020-08-08,K. Osei,Phone,Promise to pay,368.10,2020-08-12
+C000699,L00633,2019-12-05,M. Chen,Phone,Promise to pay,263.28,2019-12-11
+C000700,L00633,2020-01-20,M. Chen,Email,Left message,,
+C000701,L00633,2020-02-13,M. Chen,SMS,Paid in call,,
+C000702,L00634,2019-12-16,T. Walker,Phone,Left message,,
+C000703,L00634,2020-01-13,T. Walker,Phone,No answer,,
+C000704,L00634,2020-02-19,T. Walker,SMS,No answer,,
+C000705,L00634,2020-03-08,T. Walker,SMS,Promise to pay,362.74,2020-03-12
+C000706,L00634,2020-04-19,T. Walker,SMS,Promise to pay,2176.44,2020-04-24
+C000707,L00635,2019-11-11,S. Patel,Phone,Promise to pay,109.00,2019-11-25
+C000708,L00635,2019-12-13,S. Patel,SMS,Promise to pay,327.00,2019-12-21
+C000709,L00635,2020-02-16,S. Patel,Phone,Left message,,
+C000710,L00635,2020-08-07,S. Patel,SMS,Left message,,
+C000711,L00635,2020-11-13,S. Patel,Phone,No answer,,
+C000712,L00639,2019-08-19,M. Chen,Email,No answer,,
+C000713,L00639,2019-09-16,M. Chen,Email,Promise to pay,830.92,2019-09-30
+C000714,L00639,2019-10-20,M. Chen,SMS,Promise to pay,415.46,2019-11-02
+C000715,L00639,2019-11-14,M. Chen,Phone,Paid in call,,
+C000716,L00640,2019-09-09,T. Walker,Phone,Promise to pay,228.80,2019-09-13
+C000717,L00640,2019-10-05,T. Walker,Email,Refused,,
+C000718,L00640,2019-11-08,T. Walker,Phone,Refused,,
+C000719,L00640,2019-12-15,T. Walker,Phone,Promise to pay,114.40,2019-12-18
+C000720,L00640,2020-01-10,T. Walker,Phone,Paid in call,,
+C000721,L00640,2020-08-08,T. Walker,SMS,Left message,,
+C000722,L00640,2020-09-10,T. Walker,SMS,Refused,,
+C000723,L00640,2020-10-07,T. Walker,Phone,Left message,,
+C000724,L00640,2020-11-18,T. Walker,SMS,Promise to pay,114.40,2020-11-25
+C000725,L00640,2020-12-14,T. Walker,Email,Paid in call,,
+C000726,L00642,2019-10-10,A. Bello,Phone,Paid in call,,
+C000727,L00642,2020-09-17,A. Bello,Phone,Promise to pay,1142.74,2020-09-29
+C000728,L00645,2020-12-07,M. Chen,Phone,Promise to pay,173.20,2020-12-13
+C000729,L00646,2019-09-06,T. Walker,Email,Paid in call,,
+C000730,L00648,2019-08-07,A. Bello,Email,Paid in call,,
+C000731,L00649,2019-09-06,J. Ruiz,Phone,Left message,,
+C000732,L00649,2019-10-20,J. Ruiz,Phone,Promise to pay,801.21,2019-11-03
+C000733,L00652,2020-08-08,T. Walker,Phone,No answer,,
+C000734,L00652,2020-09-16,T. Walker,Phone,Promise to pay,1237.04,2020-09-21
+C000735,L00653,2020-10-12,S. Patel,SMS,No answer,,
+C000736,L00654,2020-07-10,A. Bello,Phone,Refused,,
+C000737,L00654,2020-11-06,A. Bello,Phone,Promise to pay,1788.02,2020-11-11
+C000738,L00654,2020-12-12,A. Bello,Phone,Refused,,
+C000739,L00660,2020-02-18,A. Bello,SMS,Promise to pay,403.41,2020-02-27
+C000740,L00660,2020-03-14,A. Bello,Email,Paid in call,,
+C000741,L00660,2020-07-05,A. Bello,Letter,Promise to pay,806.82,2020-07-08
+C000742,L00660,2020-08-12,A. Bello,Email,Refused,,
+C000743,L00660,2020-09-15,A. Bello,Phone,Refused,,
+C000744,L00660,2020-10-18,A. Bello,SMS,Promise to pay,806.82,2020-10-29
+C000745,L00662,2019-10-13,K. Osei,Phone,Paid in call,,
+C000746,L00663,2019-12-07,M. Chen,SMS,Promise to pay,65.43,2019-12-14
+C000747,L00663,2020-01-06,M. Chen,SMS,Paid in call,,
+C000748,L00664,2020-04-08,T. Walker,Email,Left message,,
+C000749,L00664,2020-05-12,T. Walker,Letter,No answer,,
+C000750,L00667,2020-02-05,J. Ruiz,Email,Refused,,
+C000751,L00667,2020-03-06,J. Ruiz,Phone,Left message,,
+C000752,L00667,2020-04-05,J. Ruiz,Phone,Paid in call,,
+C000753,L00668,2020-10-18,K. Osei,Email,Paid in call,,
+C000754,L00672,2019-11-17,A. Bello,Email,Left message,,
+C000755,L00675,2020-05-20,M. Chen,Phone,No answer,,
+C000756,L00675,2020-06-10,M. Chen,Email,Paid in call,,
+C000757,L00675,2020-10-14,M. Chen,SMS,Paid in call,,
+C000758,L00678,2020-02-19,A. Bello,Phone,Paid in call,,
+C000759,L00679,2020-10-18,J. Ruiz,SMS,Promise to pay,1119.50,2020-10-24
+C000760,L00679,2020-11-13,J. Ruiz,Phone,Promise to pay,1119.50,2020-11-17
+C000761,L00683,2019-09-08,S. Patel,Phone,Left message,,
+C000762,L00683,2019-10-17,S. Patel,Phone,No answer,,
+C000763,L00683,2020-01-16,S. Patel,Phone,Promise to pay,190.93,2020-01-24
+C000764,L00683,2020-02-17,S. Patel,SMS,No answer,,
+C000765,L00683,2020-03-12,S. Patel,Letter,No answer,,
+C000766,L00683,2020-04-05,S. Patel,Phone,Refused,,
+C000767,L00683,2020-05-10,S. Patel,SMS,No answer,,
+C000768,L00683,2020-06-18,S. Patel,Phone,Promise to pay,763.72,2020-06-22
+C000769,L00683,2020-07-14,S. Patel,Email,Left message,,
+C000770,L00686,2020-08-12,K. Osei,Email,Promise to pay,869.10,2020-08-19
+C000771,L00686,2020-10-06,K. Osei,Phone,Promise to pay,1738.20,2020-10-09
+C000772,L00690,2019-11-09,A. Bello,SMS,Promise to pay,261.73,2019-11-12
+C000773,L00690,2019-12-15,A. Bello,Phone,Refused,,
+C000774,L00690,2020-01-14,A. Bello,Phone,Refused,,
+C000775,L00690,2020-05-14,A. Bello,Email,Refused,,
+C000776,L00690,2020-06-10,A. Bello,Letter,Refused,,
+C000777,L00690,2020-07-18,A. Bello,SMS,Refused,,
+C000778,L00693,2019-11-09,M. Chen,Email,Promise to pay,197.09,2019-11-20
+C000779,L00693,2019-12-07,M. Chen,SMS,No answer,,
+C000780,L00693,2020-01-13,M. Chen,Phone,Left message,,
+C000781,L00693,2020-03-20,M. Chen,SMS,Promise to pay,197.09,2020-03-27
+C000782,L00693,2020-04-11,M. Chen,Letter,Promise to pay,197.09,2020-04-23
+C000783,L00694,2019-09-08,T. Walker,Phone,Promise to pay,577.47,2019-09-13
+C000784,L00694,2019-10-06,T. Walker,Email,Left message,,
+C000785,L00694,2019-11-19,T. Walker,Phone,Refused,,
+C000786,L00694,2019-12-16,T. Walker,Phone,Promise to pay,2887.35,2019-12-28
+C000787,L00695,2019-12-15,S. Patel,Phone,No answer,,
+C000788,L00695,2020-01-09,S. Patel,Phone,Refused,,
+C000789,L00695,2020-02-12,S. Patel,Phone,Paid in call,,
+C000790,L00697,2020-06-05,J. Ruiz,Phone,Promise to pay,572.05,2020-06-11
+C000791,L00697,2020-07-20,J. Ruiz,Phone,Promise to pay,1144.10,2020-08-02
+C000792,L00701,2019-10-19,S. Patel,Letter,Left message,,
+C000793,L00701,2019-12-18,S. Patel,Email,No answer,,
+C000794,L00701,2020-01-09,S. Patel,Email,No answer,,
+C000795,L00701,2020-03-08,S. Patel,SMS,Promise to pay,2198.75,2020-03-21
+C000796,L00701,2020-04-13,S. Patel,Phone,Refused,,
+C000797,L00701,2020-05-19,S. Patel,SMS,Promise to pay,2198.75,2020-05-28
+C000798,L00701,2020-06-17,S. Patel,Email,No answer,,
+C000799,L00706,2020-09-19,T. Walker,Phone,Promise to pay,749.47,2020-09-28
+C000800,L00706,2020-10-12,T. Walker,Phone,Promise to pay,1498.94,2020-10-26
+C000801,L00707,2019-10-08,S. Patel,Phone,Promise to pay,1816.30,2019-10-20
+C000802,L00707,2019-11-09,S. Patel,SMS,Promise to pay,1816.30,2019-11-20
+C000803,L00707,2020-12-11,S. Patel,SMS,Promise to pay,908.15,2020-12-18
+C000804,L00711,2020-05-10,M. Chen,Email,Left message,,
+C000805,L00712,2019-12-06,T. Walker,SMS,No answer,,
+C000806,L00712,2020-02-08,T. Walker,Letter,Left message,,
+C000807,L00712,2020-03-06,T. Walker,SMS,Promise to pay,653.95,2020-03-19
+C000808,L00712,2020-04-07,T. Walker,SMS,Refused,,
+C000809,L00715,2020-07-15,J. Ruiz,Email,Paid in call,,
+C000810,L00716,2020-04-19,K. Osei,SMS,No answer,,
+C000811,L00716,2020-05-05,K. Osei,Phone,Left message,,
+C000812,L00716,2020-06-07,K. Osei,Email,Refused,,
+C000813,L00716,2020-07-15,K. Osei,SMS,Refused,,
+C000814,L00717,2020-05-20,M. Chen,Letter,Paid in call,,
+C000815,L00719,2020-01-08,S. Patel,SMS,Paid in call,,
+C000816,L00720,2020-03-19,A. Bello,Phone,Promise to pay,390.70,2020-03-25
+C000817,L00729,2020-05-09,M. Chen,Email,No answer,,
+C000818,L00729,2020-07-12,M. Chen,Phone,Paid in call,,
+C000819,L00729,2020-09-16,M. Chen,Phone,Promise to pay,528.66,2020-09-21
+C000820,L00729,2020-10-06,M. Chen,Phone,Promise to pay,1057.32,2020-10-11
+C000821,L00730,2020-09-06,T. Walker,Letter,Left message,,
+C000822,L00730,2020-10-10,T. Walker,Email,Refused,,
+C000823,L00730,2020-11-10,T. Walker,Phone,Promise to pay,1074.52,2020-11-12
+C000824,L00730,2020-12-11,T. Walker,Phone,Promise to pay,1074.52,2020-12-21
+C000825,L00735,2019-10-07,M. Chen,Phone,Promise to pay,84.89,2019-10-10
+C000826,L00735,2019-12-10,M. Chen,Email,Paid in call,,
+C000827,L00743,2019-12-18,S. Patel,Phone,Promise to pay,633.90,2020-01-01
+C000828,L00743,2020-08-16,S. Patel,Phone,Promise to pay,316.95,2020-08-26
+C000829,L00743,2020-09-06,S. Patel,Email,No answer,,
+C000830,L00743,2020-10-17,S. Patel,SMS,Paid in call,,
+C000831,L00745,2020-10-09,J. Ruiz,SMS,Promise to pay,262.50,2020-10-18
+C000832,L00750,2020-04-10,A. Bello,Phone,Promise to pay,457.29,2020-04-23
+C000833,L00756,2019-12-19,A. Bello,SMS,Left message,,
+C000834,L00756,2020-01-15,A. Bello,SMS,No answer,,
+C000835,L00756,2020-02-16,A. Bello,Phone,Promise to pay,237.18,2020-02-29
+C000836,L00756,2020-04-11,A. Bello,Email,Refused,,
+C000837,L00756,2020-05-16,A. Bello,Phone,Left message,,
+C000838,L00756,2020-06-05,A. Bello,Phone,Refused,,
+C000839,L00756,2020-07-13,A. Bello,Email,Promise to pay,237.18,2020-07-15
+C000840,L00756,2020-08-06,A. Bello,Email,No answer,,
+C000841,L00757,2020-08-17,J. Ruiz,Phone,Promise to pay,231.45,2020-08-24
+C000842,L00757,2020-09-15,J. Ruiz,Email,Left message,,
+C000843,L00757,2020-10-09,J. Ruiz,Email,Left message,,
+C000844,L00757,2020-11-07,J. Ruiz,Phone,Promise to pay,231.45,2020-11-17
+C000845,L00757,2020-12-11,J. Ruiz,Email,Refused,,
+C000846,L00758,2020-05-18,K. Osei,Letter,No answer,,
+C000847,L00758,2020-06-07,K. Osei,Phone,Left message,,
+C000848,L00758,2020-07-14,K. Osei,Phone,No answer,,
+C000849,L00758,2020-08-19,K. Osei,Phone,No answer,,
+C000850,L00759,2020-11-05,M. Chen,Phone,Left message,,
+C000851,L00759,2020-12-26,M. Chen,SMS,Left message,,
+C000852,L00762,2020-10-14,A. Bello,Email,Promise to pay,975.40,2020-10-26
+C000853,L00762,2020-11-12,A. Bello,Phone,No answer,,
+C000854,L00762,2020-12-14,A. Bello,Phone,Promise to pay,487.70,2020-12-28
+C000855,L00763,2020-09-11,J. Ruiz,Phone,Refused,,
+C000856,L00763,2020-10-20,J. Ruiz,Phone,Promise to pay,668.00,2020-10-24
+C000857,L00773,2020-07-14,S. Patel,Phone,Paid in call,,
+C000858,L00775,2019-10-17,J. Ruiz,Email,No answer,,
+C000859,L00775,2019-11-20,J. Ruiz,Phone,Paid in call,,
+C000860,L00775,2020-01-13,J. Ruiz,Email,No answer,,
+C000861,L00775,2020-02-15,J. Ruiz,Phone,Paid in call,,
+C000862,L00775,2020-10-18,J. Ruiz,Phone,Promise to pay,648.37,2020-10-28
+C000863,L00775,2020-11-07,J. Ruiz,Email,Promise to pay,1296.74,2020-11-17
+C000864,L00775,2020-12-24,J. Ruiz,Email,No answer,,
+C000865,L00776,2020-02-12,K. Osei,Email,Promise to pay,91.94,2020-02-19
+C000866,L00776,2020-04-16,K. Osei,Phone,No answer,,
+C000867,L00776,2020-05-19,K. Osei,Email,Promise to pay,459.70,2020-05-29
+C000868,L00776,2020-08-20,K. Osei,Email,Promise to pay,183.88,2020-08-26
+C000869,L00776,2020-09-09,K. Osei,Phone,Paid in call,,
+C000870,L00778,2020-05-17,T. Walker,Phone,No answer,,
+C000871,L00778,2020-06-11,T. Walker,Phone,Left message,,
+C000872,L00778,2020-08-16,T. Walker,Phone,Promise to pay,363.91,2020-08-30
+C000873,L00778,2020-09-12,T. Walker,Phone,Promise to pay,1455.64,2020-09-15
+C000874,L00784,2020-08-18,T. Walker,SMS,Paid in call,,
+C000875,L00787,2020-10-13,J. Ruiz,Email,Refused,,
+C000876,L00787,2020-11-14,J. Ruiz,SMS,Promise to pay,123.91,2020-11-24
+C000877,L00787,2020-12-23,J. Ruiz,SMS,Promise to pay,123.91,2020-12-28
+C000878,L00790,2019-12-19,T. Walker,Letter,Refused,,
+C000879,L00790,2020-01-12,T. Walker,SMS,Refused,,
+C000880,L00790,2020-02-06,T. Walker,Email,Refused,,
+C000881,L00790,2020-03-15,T. Walker,Phone,Left message,,
+C000882,L00790,2020-11-14,T. Walker,Phone,Promise to pay,214.62,2020-11-28
+C000883,L00795,2019-10-08,M. Chen,Phone,Promise to pay,720.96,2019-10-12
+C000884,L00795,2019-11-07,M. Chen,Phone,Paid in call,,
+C000885,L00795,2020-01-15,M. Chen,SMS,Promise to pay,720.96,2020-01-20
+C000886,L00795,2020-02-13,M. Chen,Phone,No answer,,
+C000887,L00795,2020-03-15,M. Chen,Phone,Left message,,
+C000888,L00795,2020-04-05,M. Chen,Phone,Promise to pay,1441.92,2020-04-12
+C000889,L00803,2020-01-17,S. Patel,Phone,Promise to pay,246.72,2020-01-30
+C000890,L00803,2020-02-07,S. Patel,Email,Paid in call,,
+C000891,L00805,2019-11-08,J. Ruiz,SMS,Promise to pay,137.16,2019-11-19
+C000892,L00805,2019-12-16,J. Ruiz,Email,No answer,,
+C000893,L00805,2020-05-15,J. Ruiz,Phone,Promise to pay,274.32,2020-05-21
+C000894,L00805,2020-06-07,J. Ruiz,SMS,Promise to pay,274.32,2020-06-11
+C000895,L00807,2020-08-07,M. Chen,Phone,Promise to pay,119.89,2020-08-16
+C000896,L00807,2020-09-08,M. Chen,Phone,Paid in call,,
+C000897,L00809,2020-11-20,S. Patel,SMS,Refused,,
+C000898,L00811,2020-05-15,J. Ruiz,SMS,Refused,,
+C000899,L00811,2020-06-14,J. Ruiz,Email,Paid in call,,
+C000900,L00811,2020-11-19,J. Ruiz,Letter,No answer,,
+C000901,L00811,2020-12-26,J. Ruiz,Letter,No answer,,
+C000902,L00812,2020-04-14,K. Osei,Phone,Refused,,
+C000903,L00812,2020-06-06,K. Osei,Email,No answer,,
+C000904,L00812,2020-07-18,K. Osei,Letter,Paid in call,,
+C000905,L00814,2020-10-15,T. Walker,SMS,Refused,,
+C000906,L00814,2020-11-11,T. Walker,SMS,Promise to pay,2099.28,2020-11-20
+C000907,L00814,2020-12-16,T. Walker,Phone,Refused,,
+C000908,L00816,2020-09-14,A. Bello,Email,Promise to pay,223.44,2020-09-28
+C000909,L00816,2020-12-25,A. Bello,Email,No answer,,
+C000910,L00818,2020-11-14,K. Osei,Phone,Promise to pay,3243.68,2020-11-21
+C000911,L00820,2019-10-05,T. Walker,Email,Paid in call,,
+C000912,L00820,2020-10-12,T. Walker,Email,No answer,,
+C000913,L00827,2020-02-08,S. Patel,SMS,Promise to pay,540.25,2020-02-16
+C000914,L00827,2020-03-06,S. Patel,Phone,Promise to pay,540.25,2020-03-09
+C000915,L00827,2020-04-19,S. Patel,Email,No answer,,
+C000916,L00827,2020-05-06,S. Patel,SMS,Left message,,
+C000917,L00828,2020-08-08,A. Bello,Email,Promise to pay,683.36,2020-08-17
+C000918,L00830,2020-03-05,K. Osei,Letter,Left message,,
+C000919,L00830,2020-04-18,K. Osei,SMS,Promise to pay,509.47,2020-04-22
+C000920,L00830,2020-05-14,K. Osei,Letter,No answer,,
+C000921,L00830,2020-06-19,K. Osei,Phone,Refused,,
+C000922,L00830,2020-07-13,K. Osei,Phone,Paid in call,,
+C000923,L00831,2019-10-20,M. Chen,Phone,Refused,,
+C000924,L00831,2019-11-14,M. Chen,SMS,Refused,,
+C000925,L00831,2020-02-07,M. Chen,Phone,No answer,,
+C000926,L00832,2020-03-08,T. Walker,Letter,No answer,,
+C000927,L00832,2020-04-08,T. Walker,SMS,Left message,,
+C000928,L00832,2020-05-16,T. Walker,SMS,Promise to pay,3608.90,2020-05-21
+C000929,L00833,2020-08-09,S. Patel,Phone,Paid in call,,
+C000930,L00836,2020-02-09,K. Osei,SMS,Refused,,
+C000931,L00836,2020-03-08,K. Osei,Email,Refused,,
+C000932,L00836,2020-04-12,K. Osei,Phone,Refused,,
+C000933,L00836,2020-05-13,K. Osei,SMS,Left message,,
+C000934,L00836,2020-06-08,K. Osei,Email,Promise to pay,4174.65,2020-06-20
+C000935,L00844,2020-03-11,T. Walker,Letter,Refused,,
+C000936,L00844,2020-06-12,T. Walker,Phone,Promise to pay,631.00,2020-06-18
+C000937,L00846,2019-10-19,A. Bello,SMS,Paid in call,,
+C000938,L00848,2020-10-17,K. Osei,Email,Refused,,
+C000939,L00849,2020-11-16,M. Chen,Email,No answer,,
+C000940,L00849,2020-12-26,M. Chen,Phone,Left message,,
+C000941,L00855,2020-01-18,M. Chen,SMS,Left message,,
+C000942,L00859,2020-07-17,J. Ruiz,SMS,Refused,,
+C000943,L00859,2020-08-11,J. Ruiz,Phone,Promise to pay,1180.26,2020-08-17
+C000944,L00862,2020-07-16,T. Walker,Phone,Promise to pay,235.72,2020-07-28
+C000945,L00864,2020-01-09,A. Bello,Letter,Left message,,
+C000946,L00864,2020-02-14,A. Bello,SMS,Promise to pay,211.75,2020-02-27
+C000947,L00864,2020-03-16,A. Bello,SMS,Left message,,
+C000948,L00864,2020-04-20,A. Bello,Email,Promise to pay,847.00,2020-04-22
+C000949,L00864,2020-06-10,A. Bello,SMS,Left message,,
+C000950,L00864,2020-07-14,A. Bello,SMS,Promise to pay,211.75,2020-07-25
+C000951,L00864,2020-08-14,A. Bello,Email,Paid in call,,
+C000952,L00868,2019-10-16,T. Walker,Letter,Promise to pay,811.00,2019-10-27
+C000953,L00868,2019-11-20,T. Walker,Email,Promise to pay,1216.50,2019-11-24
+C000954,L00871,2019-11-10,J. Ruiz,Letter,Refused,,
+C000955,L00871,2019-12-10,J. Ruiz,Email,Left message,,
+C000956,L00874,2020-02-19,T. Walker,SMS,Left message,,
+C000957,L00874,2020-03-11,T. Walker,SMS,Refused,,
+C000958,L00874,2020-04-09,T. Walker,SMS,Promise to pay,940.28,2020-04-16
+C000959,L00874,2020-07-07,T. Walker,Email,Refused,,
+C000960,L00876,2020-02-20,A. Bello,Email,No answer,,
+C000961,L00876,2020-03-07,A. Bello,Phone,Paid in call,,
+C000962,L00886,2019-11-09,T. Walker,SMS,Paid in call,,
+C000963,L00889,2020-04-20,J. Ruiz,Email,No answer,,
+C000964,L00894,2020-12-22,A. Bello,Email,No answer,,
+C000965,L00895,2020-01-16,J. Ruiz,Phone,Promise to pay,468.95,2020-01-28
+C000966,L00895,2020-02-16,J. Ruiz,SMS,Promise to pay,937.90,2020-02-22
+C000967,L00900,2020-03-08,A. Bello,SMS,Paid in call,,
+C000968,L00901,2020-03-11,J. Ruiz,SMS,Paid in call,,
+C000969,L00909,2020-06-09,M. Chen,Phone,Paid in call,,
+C000970,L00913,2020-05-14,J. Ruiz,Phone,Promise to pay,210.67,2020-05-22
+C000971,L00915,2020-04-15,M. Chen,Phone,Promise to pay,292.83,2020-04-28
+C000972,L00915,2020-05-11,M. Chen,Letter,No answer,,
+C000973,L00915,2020-06-14,M. Chen,Phone,Left message,,
+C000974,L00915,2020-07-19,M. Chen,SMS,Left message,,
+C000975,L00915,2020-08-13,M. Chen,Email,Paid in call,,
+C000976,L00918,2020-03-20,A. Bello,Phone,No answer,,
+C000977,L00918,2020-04-20,A. Bello,Letter,Refused,,
+C000978,L00918,2020-06-20,A. Bello,Email,No answer,,
+C000979,L00918,2020-08-19,A. Bello,Email,Promise to pay,915.40,2020-08-24
+C000980,L00923,2019-11-15,S. Patel,Letter,Promise to pay,1650.44,2019-11-28
+C000981,L00923,2020-03-12,S. Patel,Email,Promise to pay,825.22,2020-03-19
+C000982,L00923,2020-04-12,S. Patel,Phone,Promise to pay,825.22,2020-04-20
+C000983,L00923,2020-05-19,S. Patel,Letter,Left message,,
+C000984,L00923,2020-10-19,S. Patel,SMS,Refused,,
+C000985,L00923,2020-11-06,S. Patel,Phone,Left message,,
+C000986,L00934,2020-06-12,T. Walker,Letter,Left message,,
+C000987,L00934,2020-07-08,T. Walker,Phone,Refused,,
+C000988,L00934,2020-08-16,T. Walker,Email,Promise to pay,250.64,2020-08-26
+C000989,L00934,2020-09-15,T. Walker,Phone,Refused,,
+C000990,L00935,2020-01-16,S. Patel,Email,No answer,,
+C000991,L00935,2020-02-12,S. Patel,SMS,Refused,,
+C000992,L00935,2020-03-08,S. Patel,Phone,Promise to pay,111.31,2020-03-22
+C000993,L00935,2020-04-11,S. Patel,Phone,Left message,,
+C000994,L00935,2020-05-13,S. Patel,Phone,No answer,,
+C000995,L00935,2020-06-11,S. Patel,SMS,Promise to pay,111.31,2020-06-16
+C000996,L00935,2020-07-11,S. Patel,Phone,Promise to pay,667.86,2020-07-23
+C000997,L00938,2020-03-09,K. Osei,Phone,Promise to pay,590.72,2020-03-12
+C000998,L00938,2020-04-14,K. Osei,Email,Promise to pay,590.72,2020-04-19
+C000999,L00938,2020-05-10,K. Osei,Letter,Refused,,
+C001000,L00938,2020-06-16,K. Osei,SMS,No answer,,
+C001001,L00938,2020-07-15,K. Osei,SMS,No answer,,
+C001002,L00938,2020-08-20,K. Osei,Email,Paid in call,,
+C001003,L00939,2020-05-20,M. Chen,Email,Promise to pay,258.74,2020-05-26
+C001004,L00939,2020-06-18,M. Chen,SMS,Promise to pay,258.74,2020-06-21
+C001005,L00942,2019-12-05,A. Bello,SMS,Promise to pay,332.01,2019-12-19
+C001006,L00942,2020-01-09,A. Bello,Email,Left message,,
+C001007,L00942,2020-02-05,A. Bello,Phone,Refused,,
+C001008,L00942,2020-03-17,A. Bello,SMS,Paid in call,,
+C001009,L00942,2020-09-07,A. Bello,Phone,Promise to pay,332.01,2020-09-21
+C001010,L00942,2020-11-13,A. Bello,Phone,Paid in call,,
+C001011,L00943,2020-12-06,J. Ruiz,Email,Left message,,
+C001012,L00948,2020-04-10,A. Bello,Letter,Left message,,
+C001013,L00948,2020-05-08,A. Bello,Phone,Refused,,
+C001014,L00948,2020-06-13,A. Bello,Letter,Left message,,
+C001015,L00948,2020-07-14,A. Bello,SMS,Promise to pay,2447.60,2020-07-28
+C001016,L00948,2020-08-18,A. Bello,Phone,Promise to pay,2937.12,2020-08-25
+C001017,L00950,2020-10-11,K. Osei,SMS,Paid in call,,
+C001018,L00956,2019-12-06,K. Osei,Email,Paid in call,,
+C001019,L00962,2020-08-14,K. Osei,Email,Left message,,
+C001020,L00962,2020-09-14,K. Osei,Phone,Left message,,
+C001021,L00962,2020-10-18,K. Osei,Phone,Refused,,
+C001022,L00962,2020-11-18,K. Osei,Phone,Left message,,
+C001023,L00962,2020-12-11,K. Osei,Letter,Promise to pay,124.33,2020-12-14
+C001024,L00963,2019-12-13,M. Chen,Email,Promise to pay,530.28,2019-12-24
+C001025,L00963,2020-01-19,M. Chen,Letter,Left message,,
+C001026,L00963,2020-02-10,M. Chen,SMS,Refused,,
+C001027,L00963,2020-06-13,M. Chen,SMS,Refused,,
+C001028,L00963,2020-08-08,M. Chen,Phone,Paid in call,,
+C001029,L00968,2020-07-11,K. Osei,Phone,Promise to pay,258.38,2020-07-19
+C001030,L00973,2020-05-07,J. Ruiz,Email,Promise to pay,250.63,2020-05-10
+C001031,L00973,2020-06-11,J. Ruiz,SMS,Promise to pay,250.63,2020-06-18
+C001032,L00973,2020-07-13,J. Ruiz,SMS,Promise to pay,1002.52,2020-07-20
+C001033,L00973,2020-09-06,J. Ruiz,Phone,Paid in call,,
+C001034,L00975,2020-05-15,M. Chen,Phone,Promise to pay,238.92,2020-05-29
+C001035,L00975,2020-06-16,M. Chen,Email,Left message,,
+C001036,L00975,2020-08-10,M. Chen,Phone,Left message,,
+C001037,L00975,2020-09-07,M. Chen,Phone,Promise to pay,1194.60,2020-09-17
+C001038,L00975,2020-10-05,M. Chen,Phone,Promise to pay,1433.52,2020-10-09
+C001039,L00979,2020-02-10,J. Ruiz,Email,Left message,,
+C001040,L00979,2020-05-09,J. Ruiz,Phone,Promise to pay,520.40,2020-05-17
+C001041,L00980,2020-06-18,K. Osei,SMS,Promise to pay,207.18,2020-06-29
+C001042,L00980,2020-08-07,K. Osei,Phone,Paid in call,,
+C001043,L00983,2020-07-10,S. Patel,Phone,Left message,,
+C001044,L00984,2019-11-11,A. Bello,Letter,Paid in call,,
+C001045,L00995,2020-08-10,S. Patel,Email,Promise to pay,377.36,2020-08-13
+C001046,L00995,2020-09-11,S. Patel,Phone,Promise to pay,188.68,2020-09-19
+C001047,L00995,2020-10-05,S. Patel,Email,Left message,,
+C001048,L00995,2020-11-09,S. Patel,SMS,Left message,,
+C001049,L00996,2019-12-13,A. Bello,Email,No answer,,
+C001050,L00996,2020-03-12,A. Bello,Phone,Promise to pay,2677.00,2020-03-20
+C001051,L00996,2020-09-14,A. Bello,Phone,Left message,,
+C001052,L00996,2020-10-06,A. Bello,Letter,No answer,,
+C001053,L00999,2020-06-07,M. Chen,Phone,Left message,,
+C001054,L00999,2020-07-13,M. Chen,Phone,Promise to pay,1794.72,2020-07-23
+C001055,L00999,2020-08-11,M. Chen,Phone,Paid in call,,
+C001056,L01004,2020-02-14,K. Osei,Email,Promise to pay,1306.02,2020-02-25
+C001057,L01004,2020-03-10,K. Osei,Email,Paid in call,,
+C001058,L01014,2020-08-07,A. Bello,SMS,Promise to pay,245.46,2020-08-12
+C001059,L01020,2020-05-17,A. Bello,Email,Promise to pay,789.40,2020-05-19
+C001060,L01020,2020-06-20,A. Bello,Phone,Promise to pay,394.70,2020-06-27
+C001061,L01020,2020-07-12,A. Bello,Phone,Promise to pay,1184.10,2020-07-24
+C001062,L01021,2020-10-13,J. Ruiz,SMS,Promise to pay,223.70,2020-10-26
+C001063,L01023,2020-05-05,M. Chen,Phone,Left message,,
+C001064,L01023,2020-06-12,M. Chen,SMS,Promise to pay,2922.90,2020-06-25
+C001065,L01025,2020-04-19,S. Patel,Letter,Promise to pay,541.85,2020-04-28
+C001066,L01025,2020-05-10,S. Patel,Email,Refused,,
+C001067,L01025,2020-06-16,S. Patel,Email,Refused,,
+C001068,L01025,2020-08-07,S. Patel,Phone,Promise to pay,541.85,2020-08-10
+C001069,L01025,2020-10-18,S. Patel,Letter,Left message,,
+C001070,L01025,2020-11-13,S. Patel,Email,Paid in call,,
+C001071,L01026,2020-07-20,A. Bello,Phone,Left message,,
+C001072,L01026,2020-08-12,A. Bello,Phone,Promise to pay,1683.70,2020-08-18
+C001073,L01028,2020-08-06,K. Osei,Phone,Promise to pay,534.48,2020-08-09
+C001074,L01028,2020-09-10,K. Osei,SMS,Refused,,
+C001075,L01028,2020-10-11,K. Osei,Phone,Promise to pay,1603.44,2020-10-20
+C001076,L01028,2020-11-12,K. Osei,SMS,Promise to pay,2137.92,2020-11-17
+C001077,L01029,2020-07-13,M. Chen,SMS,Paid in call,,
+C001078,L01035,2020-03-19,M. Chen,SMS,Promise to pay,420.49,2020-03-25
+C001079,L01035,2020-05-10,M. Chen,Phone,Promise to pay,1261.47,2020-05-14
+C001080,L01035,2020-06-11,M. Chen,Phone,Paid in call,,
+C001081,L01036,2020-01-18,T. Walker,Phone,Paid in call,,
+C001082,L01038,2020-02-19,A. Bello,Phone,Promise to pay,538.66,2020-02-22
+C001083,L01043,2020-04-07,S. Patel,Letter,Promise to pay,103.00,2020-04-18
+C001084,L01043,2020-05-18,S. Patel,SMS,Left message,,
+C001085,L01043,2020-06-12,S. Patel,Phone,Promise to pay,412.00,2020-06-16
+C001086,L01043,2020-12-20,S. Patel,Phone,Promise to pay,103.00,2020-12-24
+C001087,L01046,2020-08-18,K. Osei,Phone,Left message,,
+C001088,L01046,2020-11-11,K. Osei,Letter,No answer,,
+C001089,L01048,2020-08-07,T. Walker,SMS,Refused,,
+C001090,L01049,2019-12-18,S. Patel,Phone,Left message,,
+C001091,L01049,2020-02-07,S. Patel,SMS,Paid in call,,
+C001092,L01051,2020-11-17,J. Ruiz,Letter,Refused,,
+C001093,L01057,2020-03-14,J. Ruiz,Phone,Left message,,
+C001094,L01057,2020-04-14,J. Ruiz,SMS,Paid in call,,
+C001095,L01058,2020-01-05,K. Osei,Email,Left message,,
+C001096,L01058,2020-06-06,K. Osei,SMS,Promise to pay,595.07,2020-06-17
+C001097,L01058,2020-07-18,K. Osei,SMS,Promise to pay,595.07,2020-07-25
+C001098,L01058,2020-08-07,K. Osei,Phone,Paid in call,,
+C001099,L01060,2020-10-08,T. Walker,Phone,Paid in call,,
+C001100,L01063,2020-03-20,J. Ruiz,Phone,Promise to pay,511.24,2020-03-26
+C001101,L01063,2020-05-16,J. Ruiz,Phone,Promise to pay,2044.96,2020-05-30
+C001102,L01068,2020-02-20,A. Bello,Email,Promise to pay,208.30,2020-02-23
+C001103,L01068,2020-03-11,A. Bello,Phone,Promise to pay,208.30,2020-03-15
+C001104,L01068,2020-04-16,A. Bello,Letter,Promise to pay,208.30,2020-04-27
+C001105,L01068,2020-05-08,A. Bello,SMS,Promise to pay,208.30,2020-05-12
+C001106,L01068,2020-06-16,A. Bello,Phone,Left message,,
+C001107,L01068,2020-07-08,A. Bello,Phone,Promise to pay,208.30,2020-07-18
+C001108,L01068,2020-08-11,A. Bello,Phone,Promise to pay,208.30,2020-08-14
+C001109,L01068,2020-09-16,A. Bello,Phone,Paid in call,,
+C001110,L01074,2020-10-05,A. Bello,Phone,Refused,,
+C001111,L01074,2020-11-19,A. Bello,SMS,Promise to pay,816.09,2020-11-26
+C001112,L01076,2020-02-10,K. Osei,Phone,Promise to pay,899.65,2020-02-20
+C001113,L01076,2020-03-05,K. Osei,Letter,Left message,,
+C001114,L01076,2020-04-11,K. Osei,Phone,Refused,,
+C001115,L01076,2020-05-09,K. Osei,Phone,Left message,,
+C001116,L01076,2020-06-14,K. Osei,Email,Promise to pay,899.65,2020-06-19
+C001117,L01078,2019-12-18,T. Walker,Email,Promise to pay,184.60,2020-01-01
+C001118,L01079,2019-12-16,S. Patel,Email,Refused,,
+C001119,L01079,2020-01-07,S. Patel,Phone,No answer,,
+C001120,L01079,2020-02-16,S. Patel,SMS,Promise to pay,375.40,2020-02-25
+C001121,L01079,2020-03-17,S. Patel,SMS,Paid in call,,
+C001122,L01083,2020-10-08,M. Chen,SMS,Promise to pay,707.65,2020-10-10
+C001123,L01083,2020-11-14,M. Chen,Phone,Paid in call,,
+C001124,L01088,2019-12-07,K. Osei,Phone,Promise to pay,298.28,2019-12-10
+C001125,L01088,2020-11-20,K. Osei,Phone,Left message,,
+C001126,L01089,2020-07-07,M. Chen,Phone,Paid in call,,
+C001127,L01092,2020-02-07,A. Bello,Phone,Promise to pay,152.56,2020-02-13
+C001128,L01092,2020-03-07,A. Bello,SMS,Paid in call,,
+C001129,L01092,2020-10-07,A. Bello,Email,No answer,,
+C001130,L01094,2020-06-12,K. Osei,Email,Left message,,
+C001131,L01094,2020-08-06,K. Osei,Phone,No answer,,
+C001132,L01094,2020-09-12,K. Osei,SMS,Refused,,
+C001133,L01094,2020-10-14,K. Osei,Phone,Paid in call,,
+C001134,L01095,2020-01-17,M. Chen,Phone,Promise to pay,1249.44,2020-01-27
+C001135,L01095,2020-02-16,M. Chen,SMS,Promise to pay,1874.16,2020-02-20
+C001136,L01095,2020-06-19,M. Chen,SMS,Promise to pay,1249.44,2020-07-01
+C001137,L01095,2020-07-08,M. Chen,SMS,Paid in call,,
+C001138,L01096,2020-11-19,T. Walker,Phone,Promise to pay,710.10,2020-11-24
+C001139,L01097,2020-02-10,S. Patel,Phone,Promise to pay,1428.48,2020-02-20
+C001140,L01097,2020-04-15,S. Patel,Email,Refused,,
+C001141,L01097,2020-05-05,S. Patel,SMS,Left message,,
+C001142,L01097,2020-06-15,S. Patel,Phone,No answer,,
+C001143,L01097,2020-07-17,S. Patel,SMS,Promise to pay,714.24,2020-07-30
+C001144,L01097,2020-08-10,S. Patel,Phone,Promise to pay,3571.20,2020-08-19
+C001145,L01097,2020-09-12,S. Patel,SMS,Promise to pay,714.24,2020-09-16
+C001146,L01098,2020-09-19,A. Bello,Phone,Promise to pay,350.82,2020-09-27
+C001147,L01099,2020-05-17,J. Ruiz,SMS,Promise to pay,1044.54,2020-05-29
+C001148,L01099,2020-06-06,J. Ruiz,Email,Promise to pay,1566.81,2020-06-09
+C001149,L01103,2020-04-11,S. Patel,Phone,Promise to pay,296.82,2020-04-25
+C001150,L01103,2020-08-15,S. Patel,Phone,Promise to pay,148.41,2020-08-29
+C001151,L01105,2020-12-18,J. Ruiz,SMS,Promise to pay,496.23,2020-12-26
+C001152,L01114,2020-02-19,T. Walker,Phone,Promise to pay,318.63,2020-02-22
+C001153,L01114,2020-03-16,T. Walker,SMS,No answer,,
+C001154,L01114,2020-04-16,T. Walker,SMS,Paid in call,,
+C001155,L01129,2020-10-08,J. Ruiz,Email,No answer,,
+C001156,L01129,2020-12-07,J. Ruiz,Letter,Refused,,
+C001157,L01131,2020-08-08,M. Chen,SMS,Promise to pay,364.29,2020-08-16
+C001158,L01131,2020-09-13,M. Chen,Phone,Promise to pay,728.58,2020-09-27
+C001159,L01132,2020-07-14,T. Walker,Phone,Left message,,
+C001160,L01132,2020-09-08,T. Walker,Phone,Refused,,
+C001161,L01132,2020-11-20,T. Walker,Letter,No answer,,
+C001162,L01139,2020-10-17,S. Patel,Phone,Paid in call,,
+C001163,L01139,2020-12-15,S. Patel,Phone,Left message,,
+C001164,L01143,2020-02-11,M. Chen,SMS,Promise to pay,533.38,2020-02-22
+C001165,L01143,2020-05-19,M. Chen,Phone,Promise to pay,266.69,2020-05-29
+C001166,L01143,2020-06-18,M. Chen,Email,Paid in call,,
+C001167,L01144,2020-02-09,T. Walker,SMS,Promise to pay,405.85,2020-02-21
+C001168,L01144,2020-03-05,T. Walker,Phone,Refused,,
+C001169,L01144,2020-04-08,T. Walker,Phone,Paid in call,,
+C001170,L01146,2020-05-07,A. Bello,Letter,Left message,,
+C001171,L01146,2020-06-18,A. Bello,Email,Paid in call,,
+C001172,L01146,2020-08-16,A. Bello,Phone,No answer,,
+C001173,L01148,2020-08-11,K. Osei,Letter,Refused,,
+C001174,L01148,2020-09-13,K. Osei,Letter,No answer,,
+C001175,L01148,2020-11-13,K. Osei,SMS,Promise to pay,557.84,2020-11-22
+C001176,L01148,2020-12-24,K. Osei,Phone,Promise to pay,2231.36,2021-01-05
+C001177,L01149,2020-01-11,M. Chen,Email,Promise to pay,1530.22,2020-01-23
+C001178,L01157,2020-09-07,S. Patel,SMS,No answer,,
+C001179,L01157,2020-10-12,S. Patel,SMS,No answer,,
+C001180,L01157,2020-11-10,S. Patel,Phone,Promise to pay,594.39,2020-11-15
+C001181,L01158,2020-07-20,A. Bello,Email,No answer,,
+C001182,L01158,2020-10-18,A. Bello,Phone,No answer,,
+C001183,L01165,2020-02-17,J. Ruiz,SMS,Promise to pay,385.06,2020-02-29
+C001184,L01165,2020-03-19,J. Ruiz,Letter,Promise to pay,577.59,2020-03-31
+C001185,L01165,2020-04-10,J. Ruiz,SMS,Paid in call,,
+C001186,L01169,2020-10-05,S. Patel,Phone,Left message,,
+C001187,L01169,2020-11-12,S. Patel,Email,Promise to pay,511.82,2020-11-26
+C001188,L01169,2020-12-18,S. Patel,Phone,No answer,,
+C001189,L01173,2020-02-09,M. Chen,Phone,Refused,,
+C001190,L01173,2020-04-20,M. Chen,Phone,Promise to pay,1211.16,2020-05-01
+C001191,L01173,2020-06-11,M. Chen,Phone,Promise to pay,1513.95,2020-06-24
+C001192,L01173,2020-08-16,M. Chen,SMS,Refused,,
+C001193,L01174,2020-02-16,T. Walker,Letter,No answer,,
+C001194,L01174,2020-03-14,T. Walker,Phone,Promise to pay,1485.75,2020-03-17
+C001195,L01174,2020-04-07,T. Walker,Email,Promise to pay,495.25,2020-04-14
+C001196,L01174,2020-05-17,T. Walker,SMS,No answer,,
+C001197,L01174,2020-06-20,T. Walker,Phone,Paid in call,,
+C001198,L01185,2020-03-15,M. Chen,Phone,Promise to pay,202.38,2020-03-25
+C001199,L01185,2020-04-14,M. Chen,SMS,No answer,,
+C001200,L01185,2020-05-14,M. Chen,Letter,No answer,,
+C001201,L01185,2020-06-15,M. Chen,Phone,Promise to pay,809.52,2020-06-28
+C001202,L01185,2020-07-15,M. Chen,Email,Left message,,
+C001203,L01185,2020-08-16,M. Chen,Phone,No answer,,
+C001204,L01185,2020-09-20,M. Chen,Phone,Refused,,
+C001205,L01185,2020-10-09,M. Chen,SMS,Promise to pay,1214.28,2020-10-21
+C001206,L01186,2020-05-10,T. Walker,SMS,Left message,,
+C001207,L01186,2020-06-15,T. Walker,Phone,Promise to pay,318.27,2020-06-21
+C001208,L01186,2020-07-12,T. Walker,Letter,Refused,,
+C001209,L01186,2020-09-17,T. Walker,Email,Promise to pay,318.27,2020-09-24
+C001210,L01186,2020-10-07,T. Walker,SMS,Promise to pay,318.27,2020-10-21
+C001211,L01186,2020-11-05,T. Walker,Email,Promise to pay,1909.62,2020-11-08
+C001212,L01187,2020-02-14,S. Patel,Phone,Paid in call,,
+C001213,L01189,2020-02-12,J. Ruiz,Phone,Left message,,
+C001214,L01189,2020-03-18,J. Ruiz,Phone,No answer,,
+C001215,L01189,2020-05-19,J. Ruiz,Phone,Promise to pay,131.56,2020-05-31
+C001216,L01189,2020-06-15,J. Ruiz,Email,Paid in call,,
+C001217,L01190,2020-11-09,K. Osei,Phone,Paid in call,,
+C001218,L01191,2020-02-07,M. Chen,SMS,Paid in call,,
+C001219,L01191,2020-10-05,M. Chen,SMS,Paid in call,,
+C001220,L01194,2020-10-18,A. Bello,Email,Paid in call,,
+C001221,L01196,2020-03-19,K. Osei,SMS,Promise to pay,330.50,2020-03-23
+C001222,L01196,2020-06-11,K. Osei,Phone,Promise to pay,165.25,2020-06-21
+C001223,L01196,2020-07-07,K. Osei,SMS,Promise to pay,495.75,2020-07-21
+C001224,L01197,2020-02-13,M. Chen,SMS,Promise to pay,802.45,2020-02-19
+C001225,L01197,2020-03-12,M. Chen,Phone,Left message,,
+C001226,L01197,2020-04-19,M. Chen,Letter,Promise to pay,3209.80,2020-04-23
+C001227,L01197,2020-05-11,M. Chen,SMS,No answer,,
+C001228,L01197,2020-06-17,M. Chen,Phone,Promise to pay,802.45,2020-06-26
+C001229,L01197,2020-07-08,M. Chen,Email,Left message,,
+C001230,L01197,2020-08-17,M. Chen,Phone,Promise to pay,3209.80,2020-08-21
+C001231,L01197,2020-09-11,M. Chen,SMS,Paid in call,,
+C001232,L01204,2020-02-14,T. Walker,Phone,Promise to pay,371.00,2020-02-17
+C001233,L01204,2020-03-13,T. Walker,Email,Refused,,
+C001234,L01204,2020-04-05,T. Walker,Letter,Left message,,
+C001235,L01204,2020-05-14,T. Walker,SMS,No answer,,
+C001236,L01204,2020-06-08,T. Walker,Email,Promise to pay,1855.00,2020-06-16
+C001237,L01204,2020-07-09,T. Walker,Phone,Promise to pay,1855.00,2020-07-22
+C001238,L01204,2020-11-12,T. Walker,Email,No answer,,
+C001239,L01204,2020-12-08,T. Walker,Phone,Promise to pay,371.00,2020-12-20
+C001240,L01205,2020-03-16,S. Patel,Email,No answer,,
+C001241,L01209,2020-12-20,M. Chen,Phone,Promise to pay,237.14,2020-12-31
+C001242,L01210,2020-05-14,T. Walker,Email,Promise to pay,145.30,2020-05-26
+C001243,L01210,2020-08-18,T. Walker,SMS,Paid in call,,
+C001244,L01212,2020-12-08,A. Bello,SMS,Refused,,
+C001245,L01214,2020-04-16,K. Osei,Phone,No answer,,
+C001246,L01214,2020-05-07,K. Osei,Email,Paid in call,,
+C001247,L01214,2020-09-07,K. Osei,SMS,Promise to pay,387.86,2020-09-13
+C001248,L01214,2020-11-08,K. Osei,Phone,Left message,,
+C001249,L01221,2020-02-08,M. Chen,Phone,Refused,,
+C001250,L01221,2020-03-12,M. Chen,SMS,No answer,,
+C001251,L01221,2020-04-12,M. Chen,Phone,Refused,,
+C001252,L01224,2020-04-06,A. Bello,Phone,Promise to pay,1689.28,2020-04-14
+C001253,L01225,2020-02-15,J. Ruiz,Phone,No answer,,
+C001254,L01225,2020-03-10,J. Ruiz,Letter,Left message,,
+C001255,L01225,2020-04-15,J. Ruiz,SMS,Promise to pay,1976.24,2020-04-29
+C001256,L01228,2020-04-07,T. Walker,Phone,Promise to pay,342.33,2020-04-16
+C001257,L01228,2020-05-19,T. Walker,Phone,Promise to pay,342.33,2020-06-02
+C001258,L01228,2020-06-05,T. Walker,Phone,No answer,,
+C001259,L01228,2020-08-10,T. Walker,Phone,Paid in call,,
+C001260,L01228,2020-11-16,T. Walker,Phone,Refused,,
+C001261,L01234,2020-06-18,T. Walker,Phone,Refused,,
+C001262,L01234,2020-08-10,T. Walker,Phone,Promise to pay,79.17,2020-08-20
+C001263,L01234,2020-09-11,T. Walker,Phone,Promise to pay,79.17,2020-09-16
+C001264,L01234,2020-10-05,T. Walker,SMS,Paid in call,,
+C001265,L01237,2020-04-06,J. Ruiz,SMS,No answer,,
+C001266,L01237,2020-05-11,J. Ruiz,SMS,Promise to pay,668.25,2020-05-18
+C001267,L01237,2020-06-08,J. Ruiz,SMS,Paid in call,,
+C001268,L01237,2020-09-13,J. Ruiz,Phone,Promise to pay,1336.50,2020-09-21
+C001269,L01237,2020-10-14,J. Ruiz,Phone,Promise to pay,2004.75,2020-10-24
+C001270,L01241,2020-09-08,S. Patel,SMS,Promise to pay,353.62,2020-09-13
+C001271,L01241,2020-10-20,S. Patel,Phone,Promise to pay,176.81,2020-10-31
+C001272,L01241,2020-11-19,S. Patel,Email,Refused,,
+C001273,L01243,2020-10-17,J. Ruiz,Phone,Promise to pay,240.13,2020-10-20
+C001274,L01243,2020-11-10,J. Ruiz,SMS,Promise to pay,480.26,2020-11-21
+C001275,L01246,2020-07-15,T. Walker,Phone,Promise to pay,214.20,2020-07-28
+C001276,L01246,2020-08-19,T. Walker,Email,Promise to pay,214.20,2020-08-26
+C001277,L01246,2020-09-20,T. Walker,Phone,Promise to pay,642.60,2020-09-28
+C001278,L01246,2020-10-19,T. Walker,Letter,Refused,,
+C001279,L01246,2020-12-14,T. Walker,Phone,No answer,,
+C001280,L01248,2020-08-13,A. Bello,Letter,Left message,,
+C001281,L01250,2020-10-06,K. Osei,Email,Refused,,
+C001282,L01252,2020-05-19,T. Walker,Letter,Promise to pay,115.52,2020-05-24
+C001283,L01252,2020-06-13,T. Walker,Phone,Promise to pay,115.52,2020-06-25
+C001284,L01252,2020-07-17,T. Walker,Phone,Promise to pay,115.52,2020-07-21
+C001285,L01252,2020-08-11,T. Walker,Phone,Left message,,
+C001286,L01252,2020-09-15,T. Walker,Phone,Promise to pay,577.60,2020-09-29
+C001287,L01252,2020-11-16,T. Walker,Letter,Promise to pay,693.12,2020-11-27
+C001288,L01252,2020-12-18,T. Walker,Phone,Promise to pay,693.12,2020-12-28
+C001289,L01253,2020-06-16,S. Patel,Phone,Promise to pay,1016.97,2020-06-27
+C001290,L01253,2020-07-17,S. Patel,Phone,Left message,,
+C001291,L01261,2020-03-18,J. Ruiz,SMS,Promise to pay,396.25,2020-03-20
+C001292,L01261,2020-04-10,J. Ruiz,SMS,Left message,,
+C001293,L01261,2020-05-07,J. Ruiz,SMS,Paid in call,,
+C001294,L01266,2020-03-08,A. Bello,Email,Promise to pay,534.68,2020-03-14
+C001295,L01266,2020-08-14,A. Bello,Phone,No answer,,
+C001296,L01266,2020-09-05,A. Bello,SMS,Refused,,
+C001297,L01266,2020-10-12,A. Bello,Phone,Promise to pay,1069.36,2020-10-18
+C001298,L01266,2020-11-11,A. Bello,Phone,Promise to pay,267.34,2020-11-20
+C001299,L01266,2020-12-17,A. Bello,SMS,Refused,,
+C001300,L01271,2020-04-08,S. Patel,SMS,Refused,,
+C001301,L01271,2020-05-12,S. Patel,Phone,Promise to pay,617.88,2020-05-21
+C001302,L01271,2020-06-19,S. Patel,SMS,Promise to pay,205.96,2020-06-23
+C001303,L01271,2020-08-14,S. Patel,SMS,No answer,,
+C001304,L01271,2020-09-16,S. Patel,SMS,Refused,,
+C001305,L01271,2020-10-19,S. Patel,Phone,Promise to pay,205.96,2020-10-30
+C001306,L01271,2020-11-12,S. Patel,SMS,Promise to pay,1029.80,2020-11-16
+C001307,L01275,2020-02-07,M. Chen,Phone,Left message,,
+C001308,L01275,2020-03-06,M. Chen,SMS,Refused,,
+C001309,L01275,2020-04-19,M. Chen,Email,Promise to pay,267.03,2020-04-28
+C001310,L01275,2020-05-16,M. Chen,Email,No answer,,
+C001311,L01278,2020-06-16,A. Bello,Email,Promise to pay,1058.30,2020-06-21
+C001312,L01278,2020-08-20,A. Bello,Email,No answer,,
+C001313,L01278,2020-09-05,A. Bello,Email,Promise to pay,529.15,2020-09-19
+C001314,L01278,2020-10-17,A. Bello,Letter,Paid in call,,
+C001315,L01280,2020-11-11,K. Osei,Phone,Promise to pay,601.98,2020-11-24
+C001316,L01280,2020-12-09,K. Osei,SMS,No answer,,
+C001317,L01283,2020-10-08,S. Patel,SMS,Promise to pay,454.42,2020-10-12
+C001318,L01294,2020-06-07,T. Walker,SMS,Promise to pay,125.76,2020-06-21
+C001319,L01294,2020-07-12,T. Walker,Email,Paid in call,,
+C001320,L01296,2020-08-19,A. Bello,SMS,Refused,,
+C001321,L01297,2020-04-12,J. Ruiz,Email,Refused,,
+C001322,L01297,2020-05-15,J. Ruiz,Phone,No answer,,
+C001323,L01297,2020-07-14,J. Ruiz,Phone,No answer,,
+C001324,L01298,2020-09-19,K. Osei,SMS,Paid in call,,
+C001325,L01301,2020-07-18,S. Patel,Letter,Promise to pay,913.26,2020-07-26
+C001326,L01305,2020-05-18,M. Chen,Phone,No answer,,
+C001327,L01305,2020-07-07,M. Chen,SMS,Paid in call,,
+C001328,L01306,2020-03-11,T. Walker,Phone,Promise to pay,472.23,2020-03-18
+C001329,L01306,2020-04-17,T. Walker,SMS,No answer,,
+C001330,L01306,2020-12-08,T. Walker,Letter,Refused,,
+C001331,L01308,2020-03-18,A. Bello,Email,Promise to pay,1329.84,2020-03-29
+C001332,L01309,2020-07-20,J. Ruiz,SMS,Refused,,
+C001333,L01309,2020-09-07,J. Ruiz,Phone,Left message,,
+C001334,L01309,2020-10-15,J. Ruiz,Phone,Promise to pay,75.24,2020-10-19
+C001335,L01309,2020-11-18,J. Ruiz,Phone,Refused,,
+C001336,L01309,2020-12-25,J. Ruiz,SMS,Refused,,
+C001337,L01310,2020-03-20,K. Osei,Phone,No answer,,
+C001338,L01310,2020-09-05,K. Osei,Letter,Left message,,
+C001339,L01317,2020-10-14,M. Chen,Phone,Promise to pay,186.08,2020-10-25
+C001340,L01317,2020-11-07,M. Chen,Phone,No answer,,
+C001341,L01317,2020-12-26,M. Chen,Letter,Promise to pay,558.24,2020-12-29
+C001342,L01319,2020-08-20,S. Patel,Phone,Promise to pay,836.00,2020-08-26
+C001343,L01319,2020-09-17,S. Patel,Email,Paid in call,,
+C001344,L01321,2020-03-20,J. Ruiz,Letter,No answer,,
+C001345,L01321,2020-04-11,J. Ruiz,Letter,Left message,,
+C001346,L01321,2020-05-20,J. Ruiz,Email,No answer,,
+C001347,L01321,2020-07-10,J. Ruiz,Phone,No answer,,
+C001348,L01321,2020-08-09,J. Ruiz,SMS,No answer,,
+C001349,L01321,2020-09-12,J. Ruiz,SMS,Refused,,
+C001350,L01322,2020-04-09,K. Osei,Letter,Left message,,
+C001351,L01322,2020-05-18,K. Osei,Phone,Refused,,
+C001352,L01323,2020-06-12,M. Chen,Letter,Paid in call,,
+C001353,L01323,2020-09-17,M. Chen,SMS,Left message,,
+C001354,L01323,2020-10-19,M. Chen,SMS,Promise to pay,476.62,2020-10-21
+C001355,L01325,2020-04-06,S. Patel,SMS,Promise to pay,243.20,2020-04-15
+C001356,L01325,2020-06-08,S. Patel,Phone,Refused,,
+C001357,L01325,2020-08-15,S. Patel,Letter,Left message,,
+C001358,L01327,2020-06-15,J. Ruiz,Phone,No answer,,
+C001359,L01330,2020-04-16,T. Walker,Phone,No answer,,
+C001360,L01330,2020-05-05,T. Walker,Letter,Promise to pay,1275.03,2020-05-13
+C001361,L01330,2020-06-11,T. Walker,Phone,Promise to pay,425.01,2020-06-25
+C001362,L01330,2020-07-11,T. Walker,Phone,Promise to pay,425.01,2020-07-20
+C001363,L01330,2020-08-17,T. Walker,SMS,Promise to pay,425.01,2020-08-30
+C001364,L01332,2020-04-15,A. Bello,Letter,Paid in call,,
+C001365,L01334,2020-05-19,K. Osei,Phone,Promise to pay,94.77,2020-05-22
+C001366,L01334,2020-06-12,K. Osei,Email,Refused,,
+C001367,L01334,2020-07-20,K. Osei,Letter,Refused,,
+C001368,L01334,2020-08-18,K. Osei,Phone,Paid in call,,
+C001369,L01338,2020-08-13,A. Bello,Email,Left message,,
+C001370,L01338,2020-09-14,A. Bello,Phone,Promise to pay,1235.25,2020-09-24
+C001371,L01338,2020-10-08,A. Bello,Phone,Left message,,
+C001372,L01338,2020-11-19,A. Bello,Phone,Refused,,
+C001373,L01338,2020-12-09,A. Bello,Phone,Promise to pay,411.75,2020-12-14
+C001374,L01340,2020-03-15,K. Osei,Email,Paid in call,,
+C001375,L01342,2020-03-18,T. Walker,Phone,Promise to pay,210.02,2020-03-31
+C001376,L01342,2020-05-12,T. Walker,Phone,Paid in call,,
+C001377,L01342,2020-11-11,T. Walker,Phone,Promise to pay,105.01,2020-11-25
+C001378,L01342,2020-12-14,T. Walker,Phone,No answer,,
+C001379,L01349,2020-04-10,S. Patel,Phone,Refused,,
+C001380,L01349,2020-05-08,S. Patel,SMS,Promise to pay,243.54,2020-05-16
+C001381,L01349,2020-06-13,S. Patel,Phone,Paid in call,,
+C001382,L01349,2020-10-18,S. Patel,Phone,Refused,,
+C001383,L01349,2020-12-24,S. Patel,Email,Promise to pay,243.54,2020-12-26
+C001384,L01350,2020-10-16,A. Bello,Phone,No answer,,
+C001385,L01350,2020-11-08,A. Bello,Email,Promise to pay,2115.48,2020-11-10
+C001386,L01351,2020-09-12,J. Ruiz,Email,No answer,,
+C001387,L01355,2020-04-10,S. Patel,Phone,Promise to pay,78.89,2020-04-21
+C001388,L01355,2020-05-20,S. Patel,Phone,Promise to pay,157.78,2020-05-28
+C001389,L01358,2020-08-14,K. Osei,SMS,Promise to pay,1128.28,2020-08-21
+C001390,L01360,2020-09-11,T. Walker,Email,Promise to pay,166.12,2020-09-22
+C001391,L01360,2020-11-06,T. Walker,Letter,Paid in call,,
+C001392,L01362,2020-03-13,A. Bello,SMS,Promise to pay,1158.53,2020-03-18
+C001393,L01362,2020-05-15,A. Bello,Phone,Paid in call,,
+C001394,L01362,2020-08-16,A. Bello,Phone,Promise to pay,2317.06,2020-08-26
+C001395,L01365,2020-04-12,M. Chen,SMS,Promise to pay,153.40,2020-04-18
+C001396,L01366,2020-11-09,T. Walker,Phone,Paid in call,,
+C001397,L01368,2020-08-14,A. Bello,Phone,Refused,,
+C001398,L01369,2020-07-18,J. Ruiz,Phone,Promise to pay,172.50,2020-07-25
+C001399,L01369,2020-08-11,J. Ruiz,Phone,Promise to pay,517.50,2020-08-22
+C001400,L01373,2020-06-20,S. Patel,SMS,Promise to pay,423.62,2020-07-03
+C001401,L01373,2020-07-16,S. Patel,Phone,Promise to pay,423.62,2020-07-21
+C001402,L01373,2020-08-07,S. Patel,Phone,Promise to pay,635.43,2020-08-11
+C001403,L01374,2020-09-12,A. Bello,SMS,Refused,,
+C001404,L01374,2020-10-07,A. Bello,SMS,Promise to pay,913.95,2020-10-13
+C001405,L01374,2020-12-16,A. Bello,Email,No answer,,
+C001406,L01375,2020-03-09,J. Ruiz,Phone,Refused,,
+C001407,L01375,2020-04-19,J. Ruiz,SMS,Promise to pay,303.43,2020-04-29
+C001408,L01375,2020-05-12,J. Ruiz,Phone,No answer,,
+C001409,L01375,2020-06-15,J. Ruiz,Phone,Promise to pay,303.43,2020-06-28
+C001410,L01375,2020-07-12,J. Ruiz,Letter,Refused,,
+C001411,L01377,2020-05-07,M. Chen,Letter,Refused,,
+C001412,L01378,2020-03-12,T. Walker,Email,Promise to pay,977.96,2020-03-22
+C001413,L01378,2020-04-05,T. Walker,Email,Refused,,
+C001414,L01378,2020-05-09,T. Walker,Phone,Promise to pay,488.98,2020-05-23
+C001415,L01378,2020-06-16,T. Walker,SMS,Promise to pay,1466.94,2020-06-28
+C001416,L01378,2020-07-18,T. Walker,SMS,Left message,,
+C001417,L01382,2020-06-09,K. Osei,SMS,No answer,,
+C001418,L01382,2020-07-14,K. Osei,SMS,Promise to pay,2521.41,2020-07-25
+C001419,L01382,2020-08-18,K. Osei,Email,No answer,,
+C001420,L01382,2020-09-05,K. Osei,Phone,No answer,,
+C001421,L01382,2020-10-10,K. Osei,Phone,Promise to pay,840.47,2020-10-17
+C001422,L01382,2020-11-05,K. Osei,Email,Left message,,
+C001423,L01383,2020-04-10,M. Chen,SMS,No answer,,
+C001424,L01383,2020-07-09,M. Chen,SMS,Left message,,
+C001425,L01383,2020-08-19,M. Chen,Email,Paid in call,,
+C001426,L01384,2020-09-18,T. Walker,Email,Promise to pay,541.18,2020-09-29
+C001427,L01384,2020-10-17,T. Walker,SMS,Refused,,
+C001428,L01384,2020-11-11,T. Walker,Phone,No answer,,
+C001429,L01384,2020-12-13,T. Walker,Letter,Paid in call,,
+C001430,L01385,2020-05-09,S. Patel,Phone,Paid in call,,
+C001431,L01386,2020-05-20,A. Bello,Email,Left message,,
+C001432,L01386,2020-06-12,A. Bello,Phone,Promise to pay,296.64,2020-06-21
+C001433,L01386,2020-08-19,A. Bello,Email,Left message,,
+C001434,L01387,2020-05-16,J. Ruiz,Phone,Refused,,
+C001435,L01387,2020-06-15,J. Ruiz,Email,Promise to pay,1871.25,2020-06-26
+C001436,L01387,2020-09-18,J. Ruiz,Email,Promise to pay,1247.50,2020-09-24
+C001437,L01387,2020-10-17,J. Ruiz,Phone,Refused,,
+C001438,L01387,2020-11-07,J. Ruiz,Phone,Paid in call,,
+C001439,L01388,2020-06-18,K. Osei,Email,Refused,,
+C001440,L01388,2020-11-19,K. Osei,Email,Refused,,
+C001441,L01389,2020-10-06,M. Chen,SMS,Refused,,
+C001442,L01389,2020-11-16,M. Chen,Letter,Left message,,
+C001443,L01389,2020-12-21,M. Chen,Email,Left message,,
+C001444,L01390,2020-08-15,T. Walker,Phone,Promise to pay,555.86,2020-08-22
+C001445,L01390,2020-09-16,T. Walker,SMS,Paid in call,,
+C001446,L01391,2020-12-10,S. Patel,Phone,Left message,,
+C001447,L01393,2020-08-16,J. Ruiz,Phone,Paid in call,,
+C001448,L01395,2020-10-05,M. Chen,Letter,Left message,,
+C001449,L01395,2020-11-20,M. Chen,SMS,Promise to pay,2041.71,2020-11-22
+C001450,L01397,2020-07-06,S. Patel,Letter,No answer,,
+C001451,L01397,2020-09-15,S. Patel,SMS,Promise to pay,277.46,2020-09-24
+C001452,L01397,2020-10-06,S. Patel,Phone,No answer,,
+C001453,L01397,2020-11-05,S. Patel,Phone,Promise to pay,554.92,2020-11-12
+C001454,L01399,2020-09-15,J. Ruiz,SMS,Refused,,
+C001455,L01399,2020-10-05,J. Ruiz,Email,Promise to pay,772.98,2020-10-11
+C001456,L01399,2020-11-20,J. Ruiz,Phone,Promise to pay,1030.64,2020-11-30
+C001457,L01400,2020-07-09,K. Osei,Phone,Promise to pay,666.72,2020-07-17
+C001458,L01400,2020-10-14,K. Osei,Phone,Refused,,
+C001459,L01400,2020-11-10,K. Osei,Phone,Promise to pay,222.24,2020-11-17
+C001460,L01400,2020-12-08,K. Osei,Phone,Promise to pay,1111.20,2020-12-14
+C001461,L01404,2020-11-18,A. Bello,SMS,Promise to pay,807.85,2020-11-25
+C001462,L01404,2020-12-09,A. Bello,Phone,Left message,,
+C001463,L01405,2020-09-14,J. Ruiz,Phone,Promise to pay,149.66,2020-09-24
+C001464,L01405,2020-10-14,J. Ruiz,Letter,Paid in call,,
+C001465,L01407,2020-07-20,M. Chen,Phone,Paid in call,,
+C001466,L01409,2020-03-11,S. Patel,Phone,No answer,,
+C001467,L01409,2020-04-07,S. Patel,Phone,Promise to pay,944.48,2020-04-12
+C001468,L01409,2020-06-13,S. Patel,Letter,Refused,,
+C001469,L01409,2020-07-08,S. Patel,Email,No answer,,
+C001470,L01409,2020-08-11,S. Patel,Phone,Left message,,
+C001471,L01409,2020-09-06,S. Patel,Phone,Promise to pay,472.24,2020-09-17
+C001472,L01409,2020-11-15,S. Patel,Email,Paid in call,,
+C001473,L01410,2020-12-22,A. Bello,Phone,Promise to pay,256.02,2021-01-03
+C001474,L01412,2020-04-18,K. Osei,Phone,Left message,,
+C001475,L01412,2020-06-19,K. Osei,Phone,No answer,,
+C001476,L01413,2020-06-10,M. Chen,Email,Left message,,
+C001477,L01413,2020-08-19,M. Chen,Phone,Refused,,
+C001478,L01414,2020-12-13,T. Walker,SMS,Promise to pay,450.97,2020-12-21
+C001479,L01416,2020-04-13,A. Bello,Phone,Paid in call,,
+C001480,L01417,2020-05-07,J. Ruiz,Letter,Paid in call,,
+C001481,L01418,2020-05-16,K. Osei,SMS,Promise to pay,297.72,2020-05-26
+C001482,L01418,2020-06-08,K. Osei,Phone,Promise to pay,446.58,2020-06-10
+C001483,L01419,2020-10-17,M. Chen,Phone,Paid in call,,
+C001484,L01421,2020-12-11,S. Patel,Phone,No answer,,
+C001485,L01422,2020-04-10,A. Bello,Phone,No answer,,
+C001486,L01422,2020-05-12,A. Bello,Email,Left message,,
+C001487,L01422,2020-06-11,A. Bello,Phone,No answer,,
+C001488,L01422,2020-07-15,A. Bello,Email,No answer,,
+C001489,L01423,2020-09-12,J. Ruiz,Email,Paid in call,,
+C001490,L01426,2020-11-06,T. Walker,SMS,Promise to pay,188.66,2020-11-18
+C001491,L01427,2020-04-11,S. Patel,SMS,Promise to pay,616.74,2020-04-22
+C001492,L01427,2020-05-07,S. Patel,Phone,Left message,,
+C001493,L01427,2020-06-14,S. Patel,Phone,No answer,,
+C001494,L01427,2020-07-05,S. Patel,Phone,No answer,,
+C001495,L01427,2020-09-13,S. Patel,SMS,Refused,,
+C001496,L01429,2020-09-14,J. Ruiz,Phone,Left message,,
+C001497,L01429,2020-11-12,J. Ruiz,Phone,Left message,,
+C001498,L01430,2020-08-09,K. Osei,Phone,Refused,,
+C001499,L01433,2020-11-17,S. Patel,Phone,Promise to pay,422.44,2020-11-22
+C001500,L01433,2020-12-17,S. Patel,Email,No answer,,
+C001501,L01436,2020-05-08,K. Osei,SMS,Paid in call,,
+C001502,L01442,2020-04-08,K. Osei,SMS,Left message,,
+C001503,L01442,2020-05-05,K. Osei,SMS,Left message,,
+C001504,L01442,2020-06-10,K. Osei,SMS,Paid in call,,
+C001505,L01442,2020-08-05,K. Osei,SMS,Promise to pay,943.32,2020-08-13
+C001506,L01443,2020-09-05,M. Chen,Phone,Promise to pay,299.98,2020-09-10
+C001507,L01443,2020-10-14,M. Chen,Letter,Promise to pay,299.98,2020-10-25
+C001508,L01443,2020-11-11,M. Chen,SMS,Promise to pay,1199.92,2020-11-25
+C001509,L01444,2020-04-05,T. Walker,Phone,Promise to pay,642.59,2020-04-14
+C001510,L01444,2020-06-13,T. Walker,SMS,No answer,,
+C001511,L01444,2020-08-17,T. Walker,Email,No answer,,
+C001512,L01444,2020-09-17,T. Walker,SMS,Refused,,
+C001513,L01444,2020-10-09,T. Walker,Phone,Promise to pay,642.59,2020-10-16
+C001514,L01447,2020-07-06,J. Ruiz,Phone,No answer,,
+C001515,L01447,2020-08-08,J. Ruiz,Phone,Paid in call,,
+C001516,L01448,2020-07-12,K. Osei,Phone,Refused,,
+C001517,L01448,2020-08-05,K. Osei,Phone,Promise to pay,410.04,2020-08-12
+C001518,L01450,2020-07-17,T. Walker,Phone,No answer,,
+C001519,L01453,2020-08-07,J. Ruiz,Phone,Paid in call,,
+C001520,L01454,2020-06-11,K. Osei,Email,Refused,,
+C001521,L01454,2020-08-09,K. Osei,Phone,Promise to pay,1413.24,2020-08-14
+C001522,L01454,2020-09-20,K. Osei,Phone,Promise to pay,471.08,2020-10-01
+C001523,L01454,2020-10-09,K. Osei,Phone,Left message,,
+C001524,L01454,2020-11-07,K. Osei,Letter,Left message,,
+C001525,L01455,2020-09-13,M. Chen,Phone,No answer,,
+C001526,L01455,2020-10-10,M. Chen,Phone,Promise to pay,732.28,2020-10-22
+C001527,L01460,2020-04-09,K. Osei,SMS,Promise to pay,278.30,2020-04-21
+C001528,L01460,2020-05-13,K. Osei,SMS,Left message,,
+C001529,L01460,2020-07-17,K. Osei,SMS,Paid in call,,
+C001530,L01466,2020-10-14,K. Osei,SMS,Promise to pay,737.14,2020-10-28
+C001531,L01466,2020-11-11,K. Osei,SMS,Left message,,
+C001532,L01466,2020-12-13,K. Osei,Email,No answer,,
+C001533,L01469,2020-06-11,S. Patel,Phone,Promise to pay,1211.40,2020-06-19
+C001534,L01469,2020-07-08,S. Patel,Email,Refused,,
+C001535,L01469,2020-08-09,S. Patel,Email,Paid in call,,
+C001536,L01470,2020-07-06,A. Bello,Phone,Promise to pay,222.29,2020-07-16
+C001537,L01470,2020-08-14,A. Bello,Email,Left message,,
+C001538,L01470,2020-09-14,A. Bello,Phone,Refused,,
+C001539,L01471,2020-07-17,J. Ruiz,Phone,Promise to pay,81.49,2020-07-20
+C001540,L01471,2020-08-15,J. Ruiz,Phone,Promise to pay,81.49,2020-08-22
+C001541,L01471,2020-09-13,J. Ruiz,Email,Paid in call,,
+C001542,L01473,2020-04-12,M. Chen,SMS,Promise to pay,258.30,2020-04-22
+C001543,L01473,2020-08-19,M. Chen,Phone,No answer,,
+C001544,L01473,2020-10-16,M. Chen,Phone,Promise to pay,129.15,2020-10-29
+C001545,L01473,2020-11-09,M. Chen,Phone,Promise to pay,387.45,2020-11-22
+C001546,L01477,2020-07-13,J. Ruiz,Phone,Left message,,
+C001547,L01477,2020-08-11,J. Ruiz,SMS,No answer,,
+C001548,L01477,2020-10-09,J. Ruiz,Email,No answer,,
+C001549,L01484,2020-11-18,K. Osei,Phone,Refused,,
+C001550,L01484,2020-12-26,K. Osei,Phone,Refused,,
+C001551,L01485,2020-12-06,M. Chen,SMS,Promise to pay,150.98,2020-12-19
+C001552,L01487,2020-04-15,S. Patel,Email,Promise to pay,91.30,2020-04-20
+C001553,L01487,2020-05-13,S. Patel,Phone,Promise to pay,91.30,2020-05-23
+C001554,L01487,2020-06-17,S. Patel,Phone,No answer,,
+C001555,L01487,2020-07-20,S. Patel,Email,Left message,,
+C001556,L01487,2020-08-16,S. Patel,SMS,Promise to pay,365.20,2020-08-20
+C001557,L01487,2020-09-15,S. Patel,Letter,Promise to pay,456.50,2020-09-27
+C001558,L01487,2020-10-07,S. Patel,SMS,Promise to pay,547.80,2020-10-11
+C001559,L01489,2020-04-15,J. Ruiz,Phone,Promise to pay,704.55,2020-04-23
+C001560,L01489,2020-05-14,J. Ruiz,Email,Left message,,
+C001561,L01489,2020-06-20,J. Ruiz,Phone,Promise to pay,2113.65,2020-06-22
+C001562,L01491,2020-09-11,M. Chen,Phone,Promise to pay,165.66,2020-09-20
+C001563,L01492,2020-05-20,T. Walker,Phone,Promise to pay,662.60,2020-06-03
+C001564,L01492,2020-10-05,T. Walker,Letter,No answer,,
+C001565,L01492,2020-11-07,T. Walker,Phone,Left message,,
+C001566,L01492,2020-12-14,T. Walker,Phone,Refused,,
+C001567,L01495,2020-06-16,J. Ruiz,Email,Promise to pay,788.80,2020-06-24
+C001568,L01495,2020-07-13,J. Ruiz,Phone,Left message,,
+C001569,L01495,2020-08-09,J. Ruiz,SMS,Left message,,
+C001570,L01495,2020-09-11,J. Ruiz,Email,Promise to pay,394.40,2020-09-20
+C001571,L01495,2020-10-09,J. Ruiz,Phone,Refused,,
+C001572,L01495,2020-11-20,J. Ruiz,Email,Refused,,
+C001573,L01496,2020-09-10,K. Osei,Phone,Promise to pay,154.26,2020-09-16
+C001574,L01496,2020-10-09,K. Osei,Phone,No answer,,
+C001575,L01496,2020-12-21,K. Osei,Letter,Paid in call,,
+C001576,L01499,2020-06-13,S. Patel,Email,Paid in call,,
+C001577,L01499,2020-12-26,S. Patel,Phone,Refused,,
+C001578,L01500,2020-05-05,A. Bello,Phone,Paid in call,,
+C001579,L01502,2020-04-08,K. Osei,Phone,No answer,,
+C001580,L01502,2020-06-13,K. Osei,Email,Promise to pay,238.40,2020-06-20
+C001581,L01502,2020-07-14,K. Osei,Phone,Left message,,
+C001582,L01502,2020-08-06,K. Osei,Phone,Promise to pay,238.40,2020-08-11
+C001583,L01502,2020-10-15,K. Osei,SMS,Promise to pay,1430.40,2020-10-29
+C001584,L01504,2020-08-09,T. Walker,Email,Refused,,
+C001585,L01504,2020-09-14,T. Walker,Phone,Promise to pay,65.96,2020-09-25
+C001586,L01504,2020-10-08,T. Walker,Letter,Left message,,
+C001587,L01504,2020-11-10,T. Walker,Letter,Refused,,
+C001588,L01504,2020-12-24,T. Walker,Phone,Paid in call,,
+C001589,L01511,2020-06-20,S. Patel,SMS,Paid in call,,
+C001590,L01511,2020-09-19,S. Patel,Email,No answer,,
+C001591,L01511,2020-10-10,S. Patel,Phone,Promise to pay,379.12,2020-10-24
+C001592,L01511,2020-11-12,S. Patel,Phone,Promise to pay,379.12,2020-11-26
+C001593,L01511,2020-12-25,S. Patel,Letter,Promise to pay,379.12,2020-12-29
+C001594,L01512,2020-08-19,A. Bello,Phone,Promise to pay,273.19,2020-08-21
+C001595,L01512,2020-11-06,A. Bello,SMS,Paid in call,,
+C001596,L01513,2020-10-17,J. Ruiz,Phone,Promise to pay,1360.54,2020-10-29
+C001597,L01514,2020-07-13,K. Osei,Letter,Paid in call,,
+C001598,L01514,2020-09-09,K. Osei,Phone,Paid in call,,
+C001599,L01514,2020-11-06,K. Osei,Email,Paid in call,,
+C001600,L01516,2020-05-13,T. Walker,SMS,No answer,,
+C001601,L01516,2020-06-14,T. Walker,Phone,Promise to pay,2782.14,2020-06-22
+C001602,L01519,2020-07-10,J. Ruiz,SMS,Promise to pay,1586.16,2020-07-19
+C001603,L01521,2020-07-05,M. Chen,Letter,Promise to pay,254.48,2020-07-19
+C001604,L01521,2020-09-20,M. Chen,Phone,Paid in call,,
+C001605,L01522,2020-09-12,T. Walker,Letter,Paid in call,,
+C001606,L01522,2020-12-23,T. Walker,SMS,No answer,,
+C001607,L01525,2020-04-11,J. Ruiz,SMS,Paid in call,,
+C001608,L01525,2020-12-21,J. Ruiz,Phone,No answer,,
+C001609,L01526,2020-09-07,K. Osei,Phone,Left message,,
+C001610,L01526,2020-10-09,K. Osei,SMS,Promise to pay,2543.19,2020-10-14
+C001611,L01526,2020-11-08,K. Osei,Email,Paid in call,,
+C001612,L01531,2020-08-13,J. Ruiz,Letter,Promise to pay,122.64,2020-08-25
+C001613,L01531,2020-09-11,J. Ruiz,Letter,Left message,,
+C001614,L01531,2020-10-18,J. Ruiz,Phone,Promise to pay,245.28,2020-10-27
+C001615,L01531,2020-11-11,J. Ruiz,Phone,Promise to pay,245.28,2020-11-17
+C001616,L01532,2020-04-19,K. Osei,Letter,No answer,,
+C001617,L01532,2020-05-10,K. Osei,Phone,Promise to pay,909.30,2020-05-22
+C001618,L01532,2020-06-19,K. Osei,Phone,Promise to pay,1212.40,2020-07-02
+C001619,L01532,2020-11-08,K. Osei,Email,Left message,,
+C001620,L01532,2020-12-28,K. Osei,Email,No answer,,
+C001621,L01535,2020-04-09,S. Patel,Email,No answer,,
+C001622,L01535,2020-05-19,S. Patel,Letter,Refused,,
+C001623,L01535,2020-06-09,S. Patel,Email,No answer,,
+C001624,L01537,2020-04-06,J. Ruiz,Email,Paid in call,,
+C001625,L01537,2020-08-18,J. Ruiz,Phone,Left message,,
+C001626,L01537,2020-09-13,J. Ruiz,Email,Refused,,
+C001627,L01537,2020-12-05,J. Ruiz,SMS,No answer,,
+C001628,L01538,2020-06-14,K. Osei,Letter,Promise to pay,472.40,2020-06-28
+C001629,L01541,2020-09-09,S. Patel,Phone,Promise to pay,542.50,2020-09-23
+C001630,L01543,2020-07-19,J. Ruiz,Email,Refused,,
+C001631,L01543,2020-08-14,J. Ruiz,Letter,No answer,,
+C001632,L01545,2020-05-05,M. Chen,SMS,Left message,,
+C001633,L01545,2020-06-08,M. Chen,Phone,Paid in call,,
+C001634,L01548,2020-06-15,A. Bello,Email,Paid in call,,
+C001635,L01548,2020-08-14,A. Bello,Email,Left message,,
+C001636,L01548,2020-09-17,A. Bello,Letter,Left message,,
+C001637,L01548,2020-10-12,A. Bello,Phone,No answer,,
+C001638,L01548,2020-11-07,A. Bello,SMS,Left message,,
+C001639,L01550,2020-09-05,K. Osei,SMS,Paid in call,,
+C001640,L01556,2020-07-05,K. Osei,Email,Refused,,
+C001641,L01556,2020-08-14,K. Osei,SMS,Refused,,
+C001642,L01556,2020-09-20,K. Osei,Phone,Promise to pay,112.40,2020-09-29
+C001643,L01556,2020-10-07,K. Osei,Phone,No answer,,
+C001644,L01556,2020-11-18,K. Osei,SMS,Promise to pay,449.60,2020-12-01
+C001645,L01556,2020-12-12,K. Osei,Phone,Refused,,
+C001646,L01557,2020-05-19,M. Chen,Letter,Promise to pay,116.47,2020-05-21
+C001647,L01557,2020-06-17,M. Chen,Email,Refused,,
+C001648,L01557,2020-07-20,M. Chen,SMS,Refused,,
+C001649,L01557,2020-08-14,M. Chen,Phone,Promise to pay,465.88,2020-08-27
+C001650,L01559,2020-11-17,S. Patel,Phone,No answer,,
+C001651,L01559,2020-12-12,S. Patel,Phone,No answer,,
+C001652,L01561,2020-06-14,J. Ruiz,SMS,Paid in call,,
+C001653,L01561,2020-10-09,J. Ruiz,Phone,Promise to pay,1204.10,2020-10-14
+C001654,L01577,2020-12-14,S. Patel,Phone,Promise to pay,747.40,2020-12-18
+C001655,L01590,2020-12-17,A. Bello,Email,No answer,,
+C001656,L01600,2020-05-07,T. Walker,Phone,No answer,,
+C001657,L01600,2020-07-05,T. Walker,Email,Refused,,
+C001658,L01600,2020-08-09,T. Walker,Email,Promise to pay,923.80,2020-08-13
+C001659,L01602,2020-08-19,A. Bello,Phone,Promise to pay,131.47,2020-08-29
+C001660,L01602,2020-10-14,A. Bello,Email,Left message,,
+C001661,L01602,2020-12-18,A. Bello,Phone,Left message,,
+C001662,L01603,2020-10-05,J. Ruiz,Phone,No answer,,
+C001663,L01606,2020-07-16,T. Walker,Phone,No answer,,
+C001664,L01606,2020-08-08,T. Walker,Phone,Left message,,
+C001665,L01608,2020-10-13,A. Bello,Email,Left message,,
+C001666,L01608,2020-11-12,A. Bello,Letter,Promise to pay,484.38,2020-11-24
+C001667,L01612,2020-06-12,T. Walker,Email,No answer,,
+C001668,L01612,2020-07-10,T. Walker,Email,Left message,,
+C001669,L01612,2020-08-19,T. Walker,SMS,Left message,,
+C001670,L01612,2020-12-15,T. Walker,SMS,Left message,,
+C001671,L01613,2020-11-11,S. Patel,Email,No answer,,
+C001672,L01613,2020-12-10,S. Patel,Phone,Paid in call,,
+C001673,L01614,2020-07-15,A. Bello,SMS,No answer,,
+C001674,L01614,2020-08-14,A. Bello,Phone,Promise to pay,1285.80,2020-08-25
+C001675,L01614,2020-11-09,A. Bello,Letter,No answer,,
+C001676,L01614,2020-12-08,A. Bello,Email,Refused,,
+C001677,L01623,2020-05-06,M. Chen,Phone,Paid in call,,
+C001678,L01629,2020-07-10,M. Chen,Phone,Promise to pay,2361.24,2020-07-12
+C001679,L01632,2020-09-10,A. Bello,SMS,Paid in call,,
+C001680,L01635,2020-06-14,M. Chen,Email,Promise to pay,599.16,2020-06-24
+C001681,L01635,2020-07-08,M. Chen,Phone,Refused,,
+C001682,L01635,2020-08-18,M. Chen,SMS,Promise to pay,1198.32,2020-08-22
+C001683,L01637,2020-07-14,S. Patel,Phone,Left message,,
+C001684,L01637,2020-08-14,S. Patel,SMS,Paid in call,,
+C001685,L01639,2020-10-15,J. Ruiz,Phone,Promise to pay,806.61,2020-10-21
+C001686,L01639,2020-11-14,J. Ruiz,Phone,Promise to pay,2419.83,2020-11-19
+C001687,L01643,2020-05-20,S. Patel,Phone,Promise to pay,495.24,2020-05-27
+C001688,L01643,2020-06-20,S. Patel,Letter,Paid in call,,
+C001689,L01643,2020-10-18,S. Patel,SMS,Promise to pay,495.24,2020-10-26
+C001690,L01643,2020-11-08,S. Patel,Phone,Left message,,
+C001691,L01643,2020-12-27,S. Patel,Phone,No answer,,
+C001692,L01646,2020-07-17,K. Osei,Email,Paid in call,,
+C001693,L01656,2020-10-19,A. Bello,Email,No answer,,
+C001694,L01657,2020-12-20,J. Ruiz,SMS,Paid in call,,
+C001695,L01659,2020-12-15,M. Chen,SMS,Left message,,
+C001696,L01664,2020-09-15,K. Osei,SMS,Left message,,
+C001697,L01672,2020-07-06,T. Walker,Phone,Promise to pay,1352.16,2020-07-11
+C001698,L01672,2020-10-14,T. Walker,SMS,No answer,,
+C001699,L01679,2020-08-09,S. Patel,SMS,No answer,,
+C001700,L01679,2020-10-05,S. Patel,SMS,Promise to pay,1268.58,2020-10-16
+C001701,L01679,2020-12-13,S. Patel,Phone,Refused,,
+C001702,L01682,2020-11-13,K. Osei,SMS,Left message,,
+C001703,L01683,2020-11-15,M. Chen,SMS,Promise to pay,373.43,2020-11-21
+C001704,L01683,2020-12-12,M. Chen,Letter,Left message,,
+C001705,L01690,2020-09-07,T. Walker,SMS,Promise to pay,204.62,2020-09-10
+C001706,L01690,2020-10-11,T. Walker,Phone,Paid in call,,
+C001707,L01692,2020-06-20,A. Bello,Phone,Promise to pay,414.58,2020-07-01
+C001708,L01692,2020-08-07,A. Bello,Letter,Refused,,
+C001709,L01692,2020-09-16,A. Bello,Phone,Promise to pay,1658.32,2020-09-30
+C001710,L01699,2020-10-17,J. Ruiz,Phone,Left message,,
+C001711,L01699,2020-11-15,J. Ruiz,Letter,Paid in call,,
+C001712,L01702,2020-06-18,T. Walker,Email,Paid in call,,
+C001713,L01702,2020-11-05,T. Walker,Letter,Refused,,
+C001714,L01707,2020-06-14,M. Chen,SMS,Paid in call,,
+C001715,L01718,2020-09-20,K. Osei,Phone,Promise to pay,2021.37,2020-09-25
+C001716,L01718,2020-10-05,K. Osei,Phone,Paid in call,,
+C001717,L01731,2020-12-19,M. Chen,Email,No answer,,
+C001718,L01732,2020-11-09,T. Walker,Phone,Promise to pay,344.56,2020-11-16
+C001719,L01735,2020-12-08,J. Ruiz,SMS,No answer,,
+C001720,L01736,2020-08-19,K. Osei,SMS,Promise to pay,656.18,2020-08-23
+C001721,L01736,2020-09-13,K. Osei,Phone,Promise to pay,656.18,2020-09-22
+C001722,L01736,2020-10-14,K. Osei,Phone,Refused,,
+C001723,L01736,2020-11-18,K. Osei,Phone,Promise to pay,3280.90,2020-12-02
+C001724,L01737,2020-06-15,M. Chen,Phone,Promise to pay,131.54,2020-06-27
+C001725,L01737,2020-08-05,M. Chen,Phone,Paid in call,,
+C001726,L01737,2020-11-18,M. Chen,Email,No answer,,
+C001727,L01739,2020-07-11,S. Patel,Email,Promise to pay,879.44,2020-07-16
+C001728,L01739,2020-08-17,S. Patel,SMS,Left message,,
+C001729,L01739,2020-09-20,S. Patel,SMS,Promise to pay,439.72,2020-10-01
+C001730,L01739,2020-10-12,S. Patel,Letter,Refused,,
+C001731,L01739,2020-11-20,S. Patel,Phone,No answer,,
+C001732,L01743,2020-10-07,M. Chen,SMS,Paid in call,,
+C001733,L01746,2020-12-26,A. Bello,Email,Paid in call,,
+C001734,L01747,2020-08-13,J. Ruiz,Email,No answer,,
+C001735,L01750,2020-10-16,T. Walker,Phone,Promise to pay,564.69,2020-10-28
+C001736,L01750,2020-12-13,T. Walker,Phone,Paid in call,,
+C001737,L01752,2020-09-17,A. Bello,Letter,Promise to pay,307.92,2020-10-01
+C001738,L01752,2020-10-13,A. Bello,Phone,Promise to pay,307.92,2020-10-15
+C001739,L01755,2020-08-06,M. Chen,SMS,Promise to pay,143.44,2020-08-18
+C001740,L01759,2020-08-18,J. Ruiz,Email,Paid in call,,
+C001741,L01760,2020-09-09,K. Osei,Phone,Promise to pay,131.39,2020-09-21
+C001742,L01760,2020-11-16,K. Osei,Phone,Promise to pay,131.39,2020-11-30
+C001743,L01760,2020-12-15,K. Osei,SMS,Paid in call,,
+C001744,L01761,2020-11-07,M. Chen,Phone,Promise to pay,187.01,2020-11-18
+C001745,L01761,2020-12-26,M. Chen,SMS,Refused,,
+C001746,L01762,2020-07-18,T. Walker,Phone,Promise to pay,467.23,2020-07-30
+C001747,L01762,2020-09-14,T. Walker,SMS,Promise to pay,467.23,2020-09-28
+C001748,L01762,2020-11-19,T. Walker,Email,Promise to pay,2336.15,2020-11-25
+C001749,L01762,2020-12-28,T. Walker,SMS,Left message,,
+C001750,L01763,2020-11-17,S. Patel,Letter,Refused,,
+C001751,L01763,2020-12-07,S. Patel,Email,Paid in call,,
+C001752,L01782,2020-08-11,A. Bello,Letter,Paid in call,,
+C001753,L01783,2020-12-10,J. Ruiz,Letter,Promise to pay,693.86,2020-12-14
+C001754,L01788,2020-07-17,A. Bello,Phone,Promise to pay,1116.90,2020-07-21
+C001755,L01788,2020-08-15,A. Bello,Email,Paid in call,,
+C001756,L01788,2020-10-18,A. Bello,Phone,Refused,,
+C001757,L01788,2020-11-13,A. Bello,Phone,Promise to pay,3350.70,2020-11-16
+C001758,L01792,2020-10-19,T. Walker,SMS,No answer,,
+C001759,L01792,2020-11-17,T. Walker,Phone,Promise to pay,936.68,2020-11-24
+C001760,L01795,2020-12-13,J. Ruiz,Phone,Promise to pay,532.96,2020-12-25
+C001761,L01797,2020-11-06,M. Chen,Letter,Left message,,
+C001762,L01797,2020-12-18,M. Chen,Phone,Left message,,
+C001763,L01815,2020-09-12,M. Chen,Phone,Promise to pay,462.54,2020-09-16
+C001764,L01815,2020-10-18,M. Chen,Phone,No answer,,
+C001765,L01815,2020-11-14,M. Chen,Email,Left message,,
+C001766,L01821,2020-12-27,M. Chen,Letter,Promise to pay,743.62,2021-01-10
+C001767,L01822,2020-10-06,T. Walker,SMS,Paid in call,,
+C001768,L01823,2020-09-20,S. Patel,SMS,Refused,,
+C001769,L01827,2020-08-11,M. Chen,SMS,Left message,,
+C001770,L01832,2020-07-05,K. Osei,Email,Promise to pay,846.68,2020-07-15
+C001771,L01832,2020-08-15,K. Osei,Phone,Refused,,
+C001772,L01832,2020-10-15,K. Osei,Phone,Promise to pay,3386.72,2020-10-12
+C001773,L01833,2020-08-15,M. Chen,Phone,Paid in call,,
+C001774,L01835,2020-10-12,S. Patel,Email,Refused,,
+C001775,L01835,2020-11-10,S. Patel,SMS,No answer,,
+C001776,L01835,2020-12-13,S. Patel,Phone,Promise to pay,112.60,2020-12-25
+C001777,L01839,2020-09-08,M. Chen,Letter,Paid in call,,
+C001778,L01840,2020-08-20,T. Walker,Email,Promise to pay,103.33,2020-08-22
+C001779,L01850,2020-07-15,K. Osei,Email,Promise to pay,1309.66,2020-07-21
+C001780,L01850,2020-11-20,K. Osei,Phone,Refused,,
+C001781,L01851,2020-11-06,M. Chen,Phone,No answer,,
+C001782,L01851,2020-12-09,M. Chen,Email,Left message,,
+C001783,L01855,2020-10-20,J. Ruiz,SMS,Promise to pay,1255.71,2020-10-24
+C001784,L01857,2020-11-07,M. Chen,Letter,Paid in call,,
+C001785,L01858,2020-11-09,T. Walker,Email,Left message,,
+C001786,L01859,2020-10-11,S. Patel,SMS,Promise to pay,291.92,2020-10-23
+C001787,L01859,2020-11-16,S. Patel,Email,Promise to pay,145.96,2020-11-19
+C001788,L01859,2020-12-22,S. Patel,Phone,Promise to pay,437.88,2020-12-29
+C001789,L01863,2020-11-15,M. Chen,Letter,Left message,,
+C001790,L01865,2020-10-16,S. Patel,Phone,Promise to pay,1183.32,2020-10-23
+C001791,L01866,2020-10-12,A. Bello,SMS,Refused,,
+C001792,L01866,2020-12-15,A. Bello,Email,Left message,,
+C001793,L01869,2020-11-11,M. Chen,SMS,No answer,,
+C001794,L01869,2020-12-11,M. Chen,Email,Refused,,
+C001795,L01880,2020-10-15,K. Osei,Phone,No answer,,
+C001796,L01880,2020-11-10,K. Osei,Phone,Promise to pay,657.99,2020-11-17
+C001797,L01880,2020-12-22,K. Osei,Phone,Promise to pay,219.33,2021-01-05
+C001798,L01881,2020-08-09,M. Chen,Email,Promise to pay,695.44,2020-08-16
+C001799,L01881,2020-09-05,M. Chen,Letter,Paid in call,,
+C001800,L01893,2020-08-12,M. Chen,Letter,Refused,,
+C001801,L01895,2020-08-15,S. Patel,SMS,Promise to pay,773.32,2020-08-24
+C001802,L01895,2020-10-05,S. Patel,SMS,Refused,,
+C001803,L01895,2020-12-14,S. Patel,SMS,Promise to pay,1933.30,2020-12-17
+C001804,L01897,2020-10-19,J. Ruiz,Phone,Refused,,
+C001805,L01897,2020-11-15,J. Ruiz,Phone,Promise to pay,380.72,2020-11-25
+C001806,L01901,2020-10-06,S. Patel,Phone,No answer,,
+C001807,L01901,2020-12-23,S. Patel,SMS,Promise to pay,4604.64,2021-01-05
+C001808,L01908,2020-09-13,A. Bello,Email,Promise to pay,388.32,2020-09-22
+C001809,L01908,2020-10-16,A. Bello,Phone,Promise to pay,194.16,2020-10-18
+C001810,L01908,2020-11-17,A. Bello,SMS,Promise to pay,194.16,2020-11-22
+C001811,L01919,2020-09-20,S. Patel,Phone,No answer,,
+C001812,L01919,2020-10-06,S. Patel,Phone,Left message,,
+C001813,L01919,2020-11-14,S. Patel,Phone,Refused,,
+C001814,L01919,2020-12-12,S. Patel,Email,Left message,,
+C001815,L01920,2020-08-10,A. Bello,SMS,Left message,,
+C001816,L01921,2020-11-16,J. Ruiz,Phone,Promise to pay,517.93,2020-11-18
+C001817,L01921,2020-12-15,J. Ruiz,SMS,Promise to pay,1035.86,2020-12-25
+C001818,L01924,2020-12-08,T. Walker,Phone,Promise to pay,171.93,2020-12-19
+C001819,L01928,2020-12-18,K. Osei,Phone,Refused,,
+C001820,L01942,2020-11-13,T. Walker,Phone,Refused,,
+C001821,L01944,2020-08-19,A. Bello,Phone,No answer,,
+C001822,L01944,2020-09-06,A. Bello,Phone,Paid in call,,
+C001823,L01945,2020-12-21,J. Ruiz,SMS,Refused,,
+C001824,L01951,2020-11-17,J. Ruiz,Phone,Paid in call,,
+C001825,L01956,2020-09-07,A. Bello,Email,Left message,,
+C001826,L01958,2020-09-14,K. Osei,Letter,Refused,,
+C001827,L01958,2020-10-13,K. Osei,Email,Paid in call,,
+C001828,L01959,2020-09-05,M. Chen,Letter,Refused,,
+C001829,L01959,2020-10-16,M. Chen,Letter,Promise to pay,1123.62,2020-10-26
+C001830,L01959,2020-12-11,M. Chen,Email,Promise to pay,1123.62,2020-12-22
+C001831,L01960,2020-12-14,T. Walker,Email,Left message,,
+C001832,L01961,2020-10-06,S. Patel,SMS,Promise to pay,336.56,2020-10-08
+C001833,L01966,2020-10-18,T. Walker,Email,No answer,,
+C001834,L01966,2020-11-05,T. Walker,Letter,Paid in call,,
+C001835,L01970,2020-11-08,K. Osei,Email,No answer,,
+C001836,L01978,2020-08-09,T. Walker,Email,Left message,,
+C001837,L01978,2020-09-06,T. Walker,Email,Promise to pay,298.71,2020-09-19
+C001838,L01978,2020-11-11,T. Walker,Email,Promise to pay,1493.55,2020-11-24
+C001839,L01978,2020-12-11,T. Walker,SMS,No answer,,
+C001840,L01992,2020-09-10,A. Bello,Phone,Paid in call,,
+C001841,L01996,2020-09-08,T. Walker,Letter,No answer,,
+C001842,L01996,2020-10-17,T. Walker,SMS,Promise to pay,161.68,2020-10-29
+C001843,L01996,2020-11-07,T. Walker,SMS,Promise to pay,646.72,2020-11-13
+C001844,L01996,2020-12-05,T. Walker,Phone,Promise to pay,646.72,2020-12-07
+C001845,L02002,2020-10-06,T. Walker,SMS,No answer,,
+C001846,L02002,2020-11-15,T. Walker,Letter,No answer,,
+C001847,L02002,2020-12-08,T. Walker,Phone,Promise to pay,2011.62,2020-12-21
+C001848,L02007,2020-12-19,M. Chen,Phone,Promise to pay,1132.24,2020-12-31
+C001849,L02017,2020-12-20,J. Ruiz,Letter,Refused,,
+C001850,L02028,2020-10-16,A. Bello,SMS,No answer,,
+C001851,L02028,2020-11-07,A. Bello,SMS,Refused,,
+C001852,L02038,2020-10-13,T. Walker,Phone,Left message,,
+C001853,L02038,2020-11-16,T. Walker,Email,Left message,,
+C001854,L02038,2020-12-11,T. Walker,SMS,Promise to pay,427.56,2020-12-20
+C001855,L02046,2020-10-17,A. Bello,Phone,No answer,,
+C001856,L02052,2020-11-08,A. Bello,Phone,Promise to pay,527.06,2020-11-21
+C001857,L02053,2020-09-07,J. Ruiz,Email,Promise to pay,300.58,2020-09-10
+C001858,L02053,2020-10-11,J. Ruiz,Email,No answer,,
+C001859,L02057,2020-12-05,S. Patel,Phone,Paid in call,,
+C001860,L02063,2020-11-13,S. Patel,Phone,Promise to pay,223.66,2020-11-24
+C001861,L02068,2020-12-22,T. Walker,SMS,Refused,,
+C001862,L02072,2020-12-12,K. Osei,Phone,Promise to pay,1923.38,2020-12-26
+C001863,L02078,2020-11-12,K. Osei,SMS,Paid in call,,
+C001864,L02096,2020-10-06,K. Osei,SMS,Refused,,
+C001865,L02096,2020-12-27,K. Osei,Email,Promise to pay,145.76,2021-01-08
+C001866,L02101,2020-10-18,J. Ruiz,Letter,Left message,,
+C001867,L02101,2020-11-05,J. Ruiz,Phone,Paid in call,,
+C001868,L02114,2020-11-19,K. Osei,Letter,Refused,,
+C001869,L02114,2020-12-13,K. Osei,SMS,Paid in call,,
+C001870,L02141,2020-10-12,S. Patel,Letter,Refused,,
+C001871,L02141,2020-11-14,S. Patel,SMS,Paid in call,,
+C001872,L02155,2020-10-17,J. Ruiz,SMS,Paid in call,,
+C001873,L02162,2020-11-18,K. Osei,Letter,Left message,,
+C001874,L02162,2020-12-25,K. Osei,Phone,No answer,,
+C001875,L02184,2020-12-14,A. Bello,Phone,Paid in call,,
+C001876,L02197,2020-10-13,J. Ruiz,SMS,Left message,,
+C001877,L02204,2020-12-06,K. Osei,SMS,Promise to pay,157.70,2020-12-20
+C001878,L02208,2020-11-10,A. Bello,Email,Refused,,
+C001879,L02209,2020-12-25,J. Ruiz,Email,Left message,,
+C001880,L02221,2020-12-13,J. Ruiz,SMS,Promise to pay,342.49,2020-12-15
+C001881,L02265,2020-11-20,M. Chen,Phone,Paid in call,,
+C001882,L02289,2020-12-20,M. Chen,Phone,Promise to pay,506.08,2021-01-03
+C001883,L02293,2020-12-12,J. Ruiz,Phone,Paid in call,,
+C001884,L90000,2020-11-07,J. Ruiz,Phone,No answer,,
+C001885,L90001,2020-04-06,J. Ruiz,Letter,No answer,,
+C001886,L90002,2020-08-12,K. Osei,Email,No answer,,

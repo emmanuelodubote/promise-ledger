@@ -1,0 +1,6 @@
+file,rows,amount
+borrowers.csv,2310,0
+loans.csv,2310,22640840.81
+statements.csv,29874,231139063.75
+payments.csv,27864,10820409.37
+contacts.csv,1886,0
